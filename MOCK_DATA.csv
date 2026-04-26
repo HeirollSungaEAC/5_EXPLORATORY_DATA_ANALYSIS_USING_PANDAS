@@ -1,0 +1,1001 @@
+Order_ID,Customer_Name,Component,Item_Name,Price,Quantity,Order_Date,Payment_Method,Delivery_Status,Warranty_Years,Customer_Rating
+1,Lars Bizzey,CPU,B550 Motherboard,267.85,5,2025-11-22,GCash,Processing,2,3.8
+2,Frannie Grafom,RAM,750W Gold,562.07,4,2026-04-20,GCash,Delivered,1,3.1
+3,Greggory Mochan,Motherboard,B550 Motherboard,643.8,3,2026-01-06,GCash,Shipped,1,4.2
+4,Cedric Oldridge,RAM,Ryzen 7 5700X3d,476.48,2,2025-07-12,GCash,Processing,2,1.9
+5,Happy Silman,GPU,Ryzen 7 5700X3d,972.26,4,2025-11-29,Cash,Delivered,1,3.2
+6,Elvera Franchyonok,Motherboard,750W Gold,721.12,2,2026-02-06,Cash,Cancelled,3,2.8
+7,Durant De Hailes,RAM,RTX 5060,646.61,3,2025-12-02,GCash,Processing,1,4.4
+8,Mickey Boothman,Power Supply,RTX 5060,300.72,2,2025-06-02,PayPal,Processing,1,2.9
+9,Michaella Fettis,GPU,750W Gold,94.37,3,2025-09-12,GCash,Shipped,3,4.1
+10,Herve Cormack,CPU,750W Gold,642.05,4,2026-02-13,GCash,Cancelled,3,2.5
+11,Trista Acom,GPU,16GB DDR4,473.78,1,2025-08-09,Credit Card,Processing,1,3.2
+12,Gian Bernaldo,Power Supply,RTX 5060,609.14,1,2025-09-05,PayPal,Delivered,3,3.1
+13,Tasha Harsent,Motherboard,Ryzen 7 5700X3d,548.51,4,2026-01-24,GCash,Processing,3,2.1
+14,Cordula Ellington,Motherboard,RTX 5060,539.55,2,2026-04-17,PayPal,Processing,2,4.5
+15,Malachi Bavister,Motherboard,750W Gold,807.63,1,2025-10-25,Credit Card,Shipped,1,1.4
+16,Candi Feasby,Power Supply,Ryzen 7 5700X3d,897.72,1,2025-11-01,Credit Card,Delivered,2,1.4
+17,Raoul Abade,RAM,16GB DDR4,764.45,3,2025-08-22,GCash,Shipped,2,4.3
+18,Lin Burkart,GPU,16GB DDR4,486.86,4,2025-12-16,Credit Card,Cancelled,3,4.5
+19,Lorita Greenalf,GPU,B550 Motherboard,413.51,3,2026-04-10,PayPal,Delivered,1,2.5
+20,Wilhelm Doale,CPU,750W Gold,98.29,3,2026-02-21,GCash,Delivered,2,4.2
+21,Rayna Swaby,Motherboard,Ryzen 7 5700X3d,85.79,3,2025-07-09,GCash,Cancelled,2,4.3
+22,Eden Farish,Power Supply,Ryzen 7 5700X3d,876.6,2,2025-12-29,Credit Card,Cancelled,3,4.0
+23,Erna Ingon,Power Supply,750W Gold,509.18,3,2025-11-06,PayPal,Shipped,2,1.4
+24,Tallulah Di Roberto,Motherboard,750W Gold,198.05,3,2026-02-25,Cash,Shipped,3,4.9
+25,Kimbell Fawthrop,CPU,16GB DDR4,777.86,4,2025-07-29,Credit Card,Processing,1,3.6
+26,Karlie Mateuszczyk,RAM,RTX 5060,711.84,3,2025-10-12,Credit Card,Delivered,1,3.0
+27,Natalee Mayward,GPU,RTX 5060,957.54,1,2026-03-05,PayPal,Delivered,1,1.2
+28,Elfie Fender,RAM,Ryzen 7 5700X3d,482.75,3,2025-05-24,PayPal,Processing,2,3.0
+29,Araldo Harcourt,Motherboard,Ryzen 7 5700X3d,406.37,3,2025-06-10,GCash,Processing,3,1.4
+30,Bibbie Whittock,Power Supply,16GB DDR4,748.67,4,2025-07-16,Credit Card,Cancelled,2,1.1
+31,Hy Brandsen,RAM,B550 Motherboard,499.44,3,2025-08-19,Credit Card,Shipped,2,3.0
+32,Anastasie Dechelette,RAM,750W Gold,501.9,2,2025-12-15,PayPal,Processing,1,1.7
+33,Cullie Verrills,Power Supply,B550 Motherboard,397.76,1,2025-06-13,Credit Card,Processing,2,4.8
+34,Ignazio Lamas,Motherboard,16GB DDR4,192.84,1,2025-07-20,Cash,Shipped,3,5.0
+35,Jon Theurer,CPU,750W Gold,863.43,3,2025-11-22,GCash,Shipped,3,3.1
+36,Tanney Tukesby,CPU,16GB DDR4,768.78,3,2026-02-24,GCash,Shipped,2,4.3
+37,Melisandra Haysom,RAM,RTX 5060,715.0,1,2026-02-18,Cash,Shipped,1,1.7
+38,Pietro Brownlea,GPU,RTX 5060,903.23,5,2025-09-15,Cash,Shipped,1,3.0
+39,Iain Matveichev,Motherboard,RTX 5060,60.55,5,2026-01-14,Credit Card,Processing,2,4.1
+40,Jedidiah Willes,GPU,B550 Motherboard,853.47,1,2026-02-14,Cash,Delivered,2,2.7
+41,Vivian Cream,Motherboard,750W Gold,531.42,2,2026-02-11,PayPal,Cancelled,3,4.9
+42,Allx Pentelo,Motherboard,RTX 5060,571.63,4,2025-12-07,GCash,Processing,1,4.6
+43,Zsa zsa Gunney,Power Supply,16GB DDR4,243.79,1,2025-10-07,GCash,Cancelled,1,4.4
+44,Shea Ivashov,CPU,B550 Motherboard,123.48,1,2025-08-23,PayPal,Shipped,1,1.1
+45,Abramo Normanvill,Motherboard,16GB DDR4,120.58,3,2026-01-29,Credit Card,Processing,3,4.2
+46,Janet Glover,RAM,750W Gold,53.48,3,2025-08-13,Credit Card,Shipped,3,1.9
+47,Rheba Di Pietro,Power Supply,Ryzen 7 5700X3d,990.91,4,2025-12-04,GCash,Processing,1,1.1
+48,Roberto Pryke,Power Supply,750W Gold,545.51,1,2025-09-09,PayPal,Shipped,2,2.7
+49,Omero Picken,Power Supply,B550 Motherboard,876.81,5,2025-07-17,PayPal,Processing,2,1.9
+50,Rosalind Gavagan,CPU,16GB DDR4,272.41,3,2026-01-07,GCash,Cancelled,1,4.7
+51,Julian Bowland,RAM,B550 Motherboard,745.22,3,2025-08-06,GCash,Delivered,2,4.1
+52,Durand Kolyagin,Power Supply,Ryzen 7 5700X3d,132.61,5,2025-08-05,PayPal,Processing,3,3.0
+53,Ailina Peto,CPU,16GB DDR4,502.14,5,2026-02-12,Credit Card,Processing,1,3.8
+54,Danit Medcalfe,RAM,750W Gold,703.82,5,2025-10-24,PayPal,Processing,1,1.3
+55,Aluin Fantone,Motherboard,Ryzen 7 5700X3d,266.84,5,2026-01-21,Cash,Delivered,1,3.1
+56,Clarance Denison,CPU,16GB DDR4,174.97,3,2025-12-06,GCash,Processing,3,3.6
+57,Hayes MacNeachtain,Motherboard,Ryzen 7 5700X3d,56.52,4,2025-04-29,Credit Card,Shipped,2,1.8
+58,Hedvig Edgeson,CPU,RTX 5060,280.29,2,2026-02-05,Credit Card,Processing,3,4.3
+59,Flint Stickney,Power Supply,16GB DDR4,992.46,5,2025-08-04,Cash,Cancelled,3,4.8
+60,Robinett Arpur,Motherboard,Ryzen 7 5700X3d,282.36,3,2025-08-04,GCash,Delivered,1,2.8
+61,Felecia Backshill,Motherboard,RTX 5060,600.84,1,2025-09-22,PayPal,Cancelled,2,4.4
+62,Ardith Pulbrook,Motherboard,750W Gold,723.73,2,2025-09-17,PayPal,Delivered,3,4.0
+63,Pedro Campagne,Power Supply,Ryzen 7 5700X3d,233.63,5,2025-05-30,GCash,Delivered,1,2.0
+64,Maje Rarity,CPU,16GB DDR4,472.03,4,2026-04-16,Cash,Processing,2,4.0
+65,Lilias Reightley,Motherboard,750W Gold,971.21,2,2025-04-29,Credit Card,Cancelled,1,3.5
+66,Hendrick Mackneis,RAM,16GB DDR4,84.22,5,2025-08-30,Cash,Shipped,2,1.4
+67,Modestia Rawlin,Power Supply,750W Gold,720.22,3,2025-06-13,GCash,Cancelled,1,3.2
+68,Kris Kimbly,Motherboard,B550 Motherboard,480.22,2,2026-01-14,GCash,Cancelled,1,1.3
+69,Artus Liptrot,Motherboard,750W Gold,872.97,2,2025-11-17,PayPal,Processing,2,3.5
+70,Gavrielle Broddle,RAM,16GB DDR4,444.97,1,2026-04-08,GCash,Processing,1,4.8
+71,Jorey Deroche,CPU,RTX 5060,109.43,2,2025-12-11,PayPal,Cancelled,2,1.6
+72,Auria Pash,Motherboard,750W Gold,271.37,2,2026-04-15,Credit Card,Shipped,1,4.9
+73,Humfrid Wellen,RAM,RTX 5060,575.31,2,2026-02-16,Credit Card,Shipped,3,4.4
+74,Karina Linbohm,Power Supply,B550 Motherboard,474.07,5,2025-10-06,PayPal,Cancelled,1,3.9
+75,Ced Thackeray,CPU,RTX 5060,70.02,5,2026-01-12,GCash,Cancelled,1,3.1
+76,Kira Celez,CPU,RTX 5060,608.78,5,2026-02-22,GCash,Processing,3,2.4
+77,Gabie Lidgley,Power Supply,750W Gold,879.82,3,2025-10-10,GCash,Delivered,2,4.2
+78,Anderson Kovalski,GPU,16GB DDR4,293.09,5,2025-04-27,Credit Card,Delivered,1,4.7
+79,Silas Leasor,GPU,750W Gold,619.49,4,2025-10-22,Credit Card,Shipped,1,4.7
+80,Agathe Fance,CPU,B550 Motherboard,446.32,1,2026-03-09,Cash,Cancelled,1,2.4
+81,Cesya Butterfill,Motherboard,RTX 5060,635.72,5,2026-03-28,Credit Card,Shipped,1,3.4
+82,Missie Leverett,CPU,Ryzen 7 5700X3d,183.38,3,2026-01-13,PayPal,Processing,1,3.2
+83,Bradley Kissock,GPU,16GB DDR4,586.98,3,2025-08-08,Cash,Cancelled,1,2.2
+84,Brnaby Bugs,RAM,Ryzen 7 5700X3d,118.23,1,2025-12-12,PayPal,Processing,1,1.9
+85,Grissel Dutton,CPU,750W Gold,208.96,2,2026-03-27,Credit Card,Processing,2,3.9
+86,Ignacio Giannotti,CPU,16GB DDR4,101.42,5,2025-11-02,GCash,Processing,2,1.3
+87,Rayna Bullers,Power Supply,Ryzen 7 5700X3d,883.02,1,2025-05-16,GCash,Processing,2,4.2
+88,Joan Haliburn,CPU,B550 Motherboard,299.58,4,2025-06-14,Credit Card,Shipped,2,4.5
+89,Roch Yankeev,GPU,750W Gold,301.97,2,2026-01-26,Cash,Shipped,2,4.8
+90,Jolene Brixey,GPU,750W Gold,185.11,1,2025-11-09,Cash,Cancelled,1,1.9
+91,Parke Raulstone,GPU,750W Gold,300.04,5,2025-10-23,PayPal,Processing,3,3.3
+92,Winnah Norssister,RAM,750W Gold,486.95,4,2026-03-22,Credit Card,Shipped,1,4.1
+93,Perren Huster,Power Supply,B550 Motherboard,923.29,2,2025-06-06,PayPal,Shipped,3,3.5
+94,Archibald Cudd,Motherboard,16GB DDR4,296.63,2,2025-06-29,Cash,Delivered,1,2.7
+95,Derron Fairy,GPU,B550 Motherboard,903.37,2,2025-05-07,Cash,Processing,1,3.0
+96,Raffaello Riseam,GPU,Ryzen 7 5700X3d,901.12,1,2025-07-12,Credit Card,Processing,1,2.6
+97,Steven Standingford,RAM,RTX 5060,682.24,2,2026-01-18,Credit Card,Cancelled,2,1.5
+98,Elinor Huggill,Power Supply,Ryzen 7 5700X3d,941.96,5,2025-06-08,Cash,Processing,3,4.8
+99,Jennine Lendrem,Motherboard,750W Gold,334.66,3,2025-05-25,Cash,Cancelled,3,4.3
+100,Margy Darnbrough,Power Supply,RTX 5060,642.82,2,2026-03-31,Credit Card,Shipped,1,2.9
+101,Mac Beagan,GPU,RTX 5060,630.45,1,2025-09-19,GCash,Cancelled,2,3.4
+102,Ulysses Hallworth,Power Supply,RTX 5060,734.01,3,2025-05-14,GCash,Shipped,1,4.8
+103,Eldridge MacFayden,CPU,16GB DDR4,637.92,5,2025-08-10,Cash,Shipped,2,2.5
+104,Gina Blankley,CPU,750W Gold,628.83,5,2025-04-30,Credit Card,Cancelled,2,1.8
+105,Aimee De Minico,Power Supply,16GB DDR4,566.01,1,2025-08-22,PayPal,Delivered,3,2.2
+106,Georgette Swadon,Motherboard,RTX 5060,699.18,4,2025-09-06,PayPal,Delivered,1,1.1
+107,Melitta Nekrews,CPU,Ryzen 7 5700X3d,875.44,3,2025-05-15,GCash,Cancelled,1,1.2
+108,Korrie Gatecliffe,Motherboard,B550 Motherboard,133.94,1,2025-09-23,PayPal,Shipped,3,4.5
+109,Hieronymus Slixby,Power Supply,RTX 5060,344.51,4,2025-10-04,Cash,Shipped,2,4.3
+110,Iggie Mandell,RAM,B550 Motherboard,410.74,4,2025-07-03,PayPal,Shipped,3,1.9
+111,Eleanore Shapira,Power Supply,B550 Motherboard,233.18,5,2026-04-19,Cash,Delivered,2,2.2
+112,Maribel Castro,RAM,Ryzen 7 5700X3d,225.46,2,2025-05-24,Cash,Processing,1,2.8
+113,Cathyleen Nicholson,CPU,16GB DDR4,630.12,2,2025-12-17,Credit Card,Processing,2,3.4
+114,Cinderella Snepp,RAM,750W Gold,641.96,5,2025-09-06,Cash,Processing,1,4.8
+115,Marcia Labusquiere,GPU,RTX 5060,757.28,5,2026-03-04,Credit Card,Delivered,2,3.4
+116,Vittorio Dolder,RAM,16GB DDR4,540.42,4,2025-06-25,Cash,Processing,1,4.4
+117,Karoline Almon,CPU,750W Gold,602.25,3,2026-03-12,GCash,Delivered,1,4.7
+118,Carling Jiracek,Motherboard,B550 Motherboard,684.05,4,2025-10-12,GCash,Delivered,2,1.8
+119,Raimundo Horsell,Motherboard,750W Gold,71.46,1,2025-07-06,Credit Card,Delivered,2,1.1
+120,Austina Pindell,GPU,750W Gold,597.35,5,2025-12-31,Cash,Delivered,3,4.4
+121,Alysia Zamora,Power Supply,Ryzen 7 5700X3d,970.01,2,2025-12-11,PayPal,Delivered,3,2.6
+122,Immanuel Blackleech,CPU,16GB DDR4,912.06,1,2025-06-04,GCash,Processing,2,2.0
+123,Kalie Illwell,GPU,RTX 5060,479.47,1,2026-03-08,Credit Card,Cancelled,1,2.1
+124,Ricki Sturley,GPU,Ryzen 7 5700X3d,991.15,4,2025-09-01,PayPal,Delivered,3,4.7
+125,Mauricio Wyd,GPU,RTX 5060,916.72,3,2025-12-23,GCash,Cancelled,2,3.7
+126,Kaitlyn Lorente,CPU,B550 Motherboard,152.69,5,2025-09-14,PayPal,Delivered,3,2.3
+127,Harlin Peck,Power Supply,B550 Motherboard,656.44,1,2025-05-19,Cash,Delivered,2,1.2
+128,Delinda Broxap,RAM,B550 Motherboard,745.8,3,2025-11-26,GCash,Processing,3,2.2
+129,Tristam Duffil,CPU,RTX 5060,489.25,5,2025-12-06,Cash,Shipped,3,1.7
+130,Konstance Glander,CPU,RTX 5060,638.5,3,2025-05-07,Credit Card,Shipped,2,2.3
+131,Vanna Pullinger,Motherboard,Ryzen 7 5700X3d,746.21,1,2026-04-07,GCash,Shipped,1,3.4
+132,Bianca Youens,CPU,750W Gold,608.12,2,2026-04-21,Credit Card,Processing,2,4.7
+133,Whitney Bowley,Power Supply,B550 Motherboard,763.12,2,2025-08-11,PayPal,Cancelled,2,1.3
+134,Sarena Cadamy,RAM,750W Gold,568.82,5,2026-04-06,Cash,Cancelled,3,3.3
+135,Cymbre Yurkiewicz,GPU,16GB DDR4,854.02,2,2025-07-19,GCash,Processing,3,1.9
+136,Caty Bilbey,Motherboard,750W Gold,623.99,3,2025-06-04,PayPal,Cancelled,1,1.6
+137,Tierney Woodcock,CPU,Ryzen 7 5700X3d,637.19,3,2025-08-12,Cash,Delivered,3,3.1
+138,Jesse Shuttleworth,GPU,B550 Motherboard,341.68,4,2025-06-03,Credit Card,Cancelled,2,4.0
+139,Christopher Burdon,Power Supply,750W Gold,598.56,1,2025-08-31,Cash,Delivered,3,2.0
+140,Sheri Ibbs,Motherboard,Ryzen 7 5700X3d,273.26,4,2025-05-26,Credit Card,Processing,2,4.6
+141,Ginelle Rogeon,CPU,Ryzen 7 5700X3d,392.39,5,2025-10-27,Cash,Processing,1,4.6
+142,Salvador Dampier,CPU,B550 Motherboard,184.95,3,2025-07-02,Credit Card,Processing,2,4.8
+143,Donall Rumney,RAM,Ryzen 7 5700X3d,80.96,3,2025-12-19,Cash,Cancelled,3,4.0
+144,Allie Hagergham,Motherboard,Ryzen 7 5700X3d,948.57,3,2025-10-29,PayPal,Cancelled,2,1.5
+145,Mickie Fawthorpe,RAM,RTX 5060,453.34,1,2025-09-15,GCash,Shipped,1,4.8
+146,Hartley Gasken,GPU,Ryzen 7 5700X3d,404.39,1,2026-04-19,Credit Card,Processing,1,4.8
+147,Madalena Aireton,GPU,B550 Motherboard,319.59,3,2025-07-22,Credit Card,Shipped,1,3.0
+148,Leicester Tharme,Power Supply,16GB DDR4,945.04,3,2026-01-29,PayPal,Cancelled,2,3.7
+149,Kareem Denyakin,Power Supply,B550 Motherboard,919.17,4,2025-05-14,PayPal,Shipped,3,2.6
+150,Cynde Cordoba,CPU,RTX 5060,846.4,4,2025-06-05,GCash,Delivered,2,1.3
+151,Danyelle Tinn,Motherboard,Ryzen 7 5700X3d,564.23,4,2025-12-14,PayPal,Processing,3,1.5
+152,Donelle Klos,RAM,RTX 5060,55.32,5,2026-01-13,GCash,Processing,1,1.2
+153,Hatty Tidmarsh,GPU,16GB DDR4,474.76,4,2026-04-22,Cash,Delivered,2,2.6
+154,Guillermo Wolfers,Motherboard,750W Gold,63.02,5,2026-03-01,Credit Card,Delivered,2,1.9
+155,Tania Mannering,GPU,750W Gold,420.62,2,2026-04-19,GCash,Processing,2,2.3
+156,Katy Gariff,CPU,RTX 5060,60.34,2,2025-08-27,GCash,Shipped,3,2.4
+157,Lory Tims,RAM,B550 Motherboard,234.93,5,2026-03-19,Cash,Shipped,3,2.5
+158,Grantham Stothart,Motherboard,RTX 5060,661.88,5,2025-12-09,Credit Card,Delivered,1,1.8
+159,Jess Lyddy,Power Supply,16GB DDR4,591.54,3,2025-10-04,Cash,Cancelled,1,1.4
+160,Martita Slyde,Motherboard,16GB DDR4,843.27,3,2025-10-04,Credit Card,Processing,2,1.4
+161,Mia Sedgeworth,Motherboard,750W Gold,189.87,5,2025-07-08,PayPal,Delivered,1,4.9
+162,Jephthah Watt,Power Supply,B550 Motherboard,735.51,2,2026-03-21,Credit Card,Processing,1,5.0
+163,Deidre Bartalini,GPU,16GB DDR4,193.61,5,2026-04-22,Cash,Processing,3,2.8
+164,Meade Boolsen,Power Supply,B550 Motherboard,777.72,1,2025-06-24,GCash,Cancelled,1,4.2
+165,Cross Norville,Motherboard,16GB DDR4,958.0,1,2026-01-23,PayPal,Delivered,3,5.0
+166,Dan Wratten,Power Supply,Ryzen 7 5700X3d,658.3,2,2025-12-23,Cash,Shipped,3,2.9
+167,Welsh Ravelus,Power Supply,B550 Motherboard,287.94,5,2025-06-02,PayPal,Delivered,3,2.5
+168,Roshelle Wiggam,Power Supply,750W Gold,945.5,3,2025-09-16,Cash,Delivered,3,3.0
+169,Ludwig Cadreman,Power Supply,16GB DDR4,272.73,1,2026-04-23,GCash,Shipped,3,4.3
+170,Igor Howat,CPU,RTX 5060,754.25,4,2025-06-06,Cash,Delivered,1,1.6
+171,Hershel Congdon,RAM,Ryzen 7 5700X3d,81.46,5,2025-12-01,PayPal,Processing,3,4.0
+172,Jackqueline Grigorkin,Power Supply,Ryzen 7 5700X3d,172.23,5,2025-10-22,Credit Card,Delivered,2,2.8
+173,Betti Sciacovelli,CPU,16GB DDR4,455.32,1,2025-10-21,Credit Card,Shipped,1,3.3
+174,Lucie Purle,CPU,Ryzen 7 5700X3d,332.83,5,2025-09-11,PayPal,Processing,2,4.7
+175,Sheba Tertre,CPU,750W Gold,694.88,3,2026-02-09,PayPal,Delivered,3,2.1
+176,Ruggiero Montes,Power Supply,750W Gold,622.91,4,2025-05-03,GCash,Processing,1,1.6
+177,Guinna Olander,CPU,16GB DDR4,523.34,1,2025-11-28,GCash,Cancelled,3,3.3
+178,Syd Giorgietto,Power Supply,Ryzen 7 5700X3d,760.43,4,2025-08-21,Credit Card,Delivered,1,3.7
+179,Shalne Perello,GPU,B550 Motherboard,490.63,4,2025-08-13,Cash,Cancelled,1,3.9
+180,Patty Baseke,Power Supply,Ryzen 7 5700X3d,627.06,4,2026-02-24,GCash,Cancelled,2,1.5
+181,Fitz Hallawell,RAM,16GB DDR4,808.5,2,2025-11-24,PayPal,Delivered,2,4.5
+182,Hewe Ramlot,GPU,B550 Motherboard,989.03,1,2025-05-05,GCash,Delivered,3,1.1
+183,Eduard Senner,GPU,750W Gold,232.21,3,2025-05-05,PayPal,Processing,1,1.1
+184,Birch Leopard,CPU,Ryzen 7 5700X3d,876.94,1,2025-12-29,GCash,Cancelled,1,3.3
+185,Oberon MacAvddy,Power Supply,B550 Motherboard,70.84,3,2025-07-21,PayPal,Delivered,3,1.1
+186,Layney Addie,RAM,Ryzen 7 5700X3d,414.03,3,2025-08-21,PayPal,Cancelled,1,4.0
+187,Vinnie Van Niekerk,Power Supply,Ryzen 7 5700X3d,978.52,4,2026-01-12,PayPal,Cancelled,3,1.7
+188,Siegfried Khotler,Power Supply,16GB DDR4,196.09,5,2025-08-22,GCash,Processing,3,3.4
+189,Salaidh Aplin,CPU,Ryzen 7 5700X3d,442.23,4,2025-08-13,PayPal,Processing,3,4.9
+190,Marylin Downham,RAM,B550 Motherboard,408.94,3,2025-05-04,PayPal,Cancelled,1,1.8
+191,Becki Seine,Power Supply,RTX 5060,283.68,3,2025-11-28,Credit Card,Cancelled,3,3.0
+192,Angelica Witts,Power Supply,B550 Motherboard,588.59,3,2025-12-29,GCash,Cancelled,1,1.8
+193,Morgen Haggata,CPU,RTX 5060,616.33,4,2025-07-25,GCash,Delivered,3,2.9
+194,Pippy Abbots,RAM,RTX 5060,631.45,1,2026-02-13,GCash,Cancelled,2,4.3
+195,Britt Farfoot,CPU,16GB DDR4,248.23,5,2025-10-30,Credit Card,Shipped,2,3.1
+196,Angil O'Sheerin,GPU,Ryzen 7 5700X3d,699.62,4,2025-07-27,Credit Card,Processing,3,2.9
+197,Alfie Schreurs,CPU,16GB DDR4,350.52,4,2026-02-13,GCash,Shipped,2,4.7
+198,Ardra Avrahamov,Motherboard,Ryzen 7 5700X3d,522.11,1,2025-10-12,Cash,Cancelled,3,1.7
+199,John Bubbings,GPU,16GB DDR4,593.7,3,2026-04-13,PayPal,Delivered,2,2.4
+200,Malva Donaldson,RAM,16GB DDR4,818.64,4,2025-10-04,Credit Card,Shipped,1,2.4
+201,Dolli Garmston,CPU,750W Gold,211.2,4,2026-04-01,PayPal,Processing,1,3.2
+202,Chip Melson,CPU,16GB DDR4,675.45,5,2025-09-14,Credit Card,Processing,2,2.4
+203,Elbert Layne,CPU,Ryzen 7 5700X3d,262.35,4,2025-05-23,GCash,Processing,3,1.9
+204,Mick Le Page,RAM,RTX 5060,963.16,5,2025-11-02,PayPal,Shipped,2,3.7
+205,Cordi Stainfield,CPU,RTX 5060,400.78,4,2025-09-27,PayPal,Cancelled,3,4.5
+206,Gilberte Corkan,CPU,750W Gold,862.62,5,2025-05-24,Cash,Cancelled,2,1.8
+207,Merna Drysdall,RAM,RTX 5060,118.61,3,2025-10-30,Cash,Processing,3,2.1
+208,Sileas Aldred,RAM,750W Gold,236.86,4,2025-12-18,GCash,Cancelled,3,3.2
+209,Sunny MacLoughlin,Power Supply,RTX 5060,125.21,3,2025-08-30,PayPal,Delivered,2,1.7
+210,Jobey Lissandri,RAM,750W Gold,564.34,1,2025-06-30,PayPal,Cancelled,2,3.2
+211,Alexis Isakovic,GPU,B550 Motherboard,189.05,3,2025-09-27,GCash,Cancelled,1,4.1
+212,Laurella Romanini,Power Supply,RTX 5060,593.88,5,2025-12-27,PayPal,Processing,2,4.7
+213,Clarissa Ahern,Power Supply,16GB DDR4,289.57,4,2025-05-21,Cash,Shipped,3,4.4
+214,Wilmar Smithend,Motherboard,RTX 5060,666.65,2,2026-03-05,Credit Card,Shipped,3,1.5
+215,Charles Ebanks,RAM,B550 Motherboard,231.2,1,2025-06-29,GCash,Delivered,1,2.9
+216,Vassily Old,Power Supply,750W Gold,895.22,3,2025-05-08,GCash,Shipped,2,1.5
+217,Rab Jervois,Motherboard,RTX 5060,89.84,3,2025-06-30,Cash,Delivered,1,4.2
+218,Chrissie Giametti,Motherboard,Ryzen 7 5700X3d,825.27,5,2025-11-05,GCash,Shipped,1,4.4
+219,Em Lindeberg,RAM,750W Gold,615.8,1,2026-02-09,PayPal,Processing,3,3.3
+220,Pyotr Musprat,RAM,RTX 5060,356.77,1,2026-04-25,Credit Card,Shipped,1,4.2
+221,Timotheus Dradey,Power Supply,Ryzen 7 5700X3d,924.29,1,2025-08-29,GCash,Shipped,1,4.2
+222,Frederigo Ropking,Power Supply,RTX 5060,762.89,1,2025-09-06,GCash,Cancelled,3,4.9
+223,Krystle Merrall,Motherboard,Ryzen 7 5700X3d,297.14,4,2025-08-13,PayPal,Shipped,3,2.7
+224,Lynea Grishakin,GPU,Ryzen 7 5700X3d,64.05,4,2025-05-06,PayPal,Cancelled,1,3.8
+225,Cassandre Wollers,Power Supply,16GB DDR4,858.72,1,2025-12-08,PayPal,Cancelled,2,1.4
+226,Archambault Spensly,CPU,B550 Motherboard,869.53,1,2025-07-13,Credit Card,Shipped,1,2.9
+227,Ophelie Oliff,Motherboard,750W Gold,785.99,3,2025-05-11,Credit Card,Processing,3,3.1
+228,Kurt Dunklee,Motherboard,750W Gold,382.07,4,2025-07-18,PayPal,Cancelled,1,4.0
+229,Pincas Doumerque,Motherboard,B550 Motherboard,957.5,3,2025-04-27,PayPal,Delivered,1,1.6
+230,Jacky Rippingall,GPU,16GB DDR4,716.89,1,2026-03-27,PayPal,Delivered,1,1.9
+231,Aguistin Sandell,CPU,RTX 5060,364.58,1,2025-12-12,Credit Card,Cancelled,2,2.4
+232,Bridie Danbye,Power Supply,RTX 5060,52.1,5,2025-09-12,GCash,Processing,3,4.6
+233,Carolee Clipston,GPU,B550 Motherboard,954.23,1,2026-02-28,PayPal,Shipped,1,1.7
+234,Harper Yoskowitz,GPU,16GB DDR4,736.71,2,2025-07-18,GCash,Shipped,1,1.8
+235,Joelle Lowson,Power Supply,RTX 5060,913.21,5,2025-08-02,Credit Card,Delivered,2,3.9
+236,Thaine Cohrs,RAM,RTX 5060,808.05,2,2025-08-10,Credit Card,Shipped,1,4.6
+237,Celestine Covely,RAM,RTX 5060,310.42,2,2025-11-25,GCash,Delivered,2,1.3
+238,Valera Rossetti,RAM,RTX 5060,336.83,4,2025-06-20,Credit Card,Shipped,1,1.9
+239,Isabelita Nathan,Motherboard,RTX 5060,435.35,2,2026-03-14,PayPal,Delivered,2,3.4
+240,Karna Kadwallider,RAM,RTX 5060,219.04,4,2025-11-19,Cash,Processing,2,2.3
+241,Rutger O'Feeny,GPU,Ryzen 7 5700X3d,989.06,1,2026-02-02,Cash,Shipped,2,3.9
+242,Susanna Puddicombe,CPU,16GB DDR4,607.33,4,2025-08-11,GCash,Delivered,1,2.8
+243,Wren Bentame,Power Supply,RTX 5060,928.14,5,2025-11-07,Credit Card,Shipped,2,2.3
+244,Belvia McAughtry,GPU,750W Gold,833.68,5,2026-03-17,Cash,Delivered,3,1.2
+245,Farleigh Kohnemann,Power Supply,16GB DDR4,236.28,2,2025-10-17,PayPal,Cancelled,2,3.4
+246,Aileen Tyres,CPU,B550 Motherboard,294.77,2,2025-08-28,GCash,Processing,2,1.5
+247,Ronnica Hucklesby,RAM,B550 Motherboard,763.28,2,2026-04-15,GCash,Delivered,3,1.5
+248,Adriana Dowers,CPU,B550 Motherboard,127.22,1,2025-05-06,Credit Card,Cancelled,2,2.9
+249,Amabelle Perree,GPU,16GB DDR4,927.28,1,2025-07-16,PayPal,Processing,2,1.4
+250,Wheeler Slight,CPU,Ryzen 7 5700X3d,801.32,3,2025-11-02,GCash,Processing,1,2.9
+251,Chevy Sentance,RAM,RTX 5060,844.7,5,2025-10-07,Cash,Shipped,1,4.1
+252,Vevay Fullom,RAM,750W Gold,844.24,5,2026-04-14,PayPal,Delivered,3,1.9
+253,Tracy Dumbleton,Motherboard,16GB DDR4,997.14,3,2026-02-24,Credit Card,Cancelled,3,1.8
+254,Rania Dibley,CPU,16GB DDR4,300.81,3,2025-11-05,GCash,Shipped,1,1.9
+255,Patsy Martineau,GPU,16GB DDR4,784.44,5,2025-11-05,PayPal,Shipped,1,4.3
+256,Ara Negro,GPU,RTX 5060,600.86,5,2025-09-30,PayPal,Processing,1,1.1
+257,Lucian Maynard,RAM,RTX 5060,983.65,3,2026-01-10,Credit Card,Processing,3,2.7
+258,Corissa Du Hamel,CPU,Ryzen 7 5700X3d,325.42,3,2025-04-27,Credit Card,Processing,2,2.7
+259,Culver Zanicchi,GPU,750W Gold,118.7,1,2026-02-19,GCash,Processing,3,4.8
+260,Karie Harvison,Power Supply,RTX 5060,907.37,3,2025-05-05,Cash,Processing,3,2.2
+261,Pat Hellyer,GPU,750W Gold,237.21,1,2026-02-24,GCash,Cancelled,3,1.4
+262,Madelena Tackett,GPU,750W Gold,111.64,1,2025-07-26,Credit Card,Delivered,2,3.5
+263,Imelda Handrik,RAM,RTX 5060,247.32,2,2025-08-21,Cash,Delivered,3,1.6
+264,Adelheid Gawler,CPU,750W Gold,491.66,5,2025-12-30,PayPal,Delivered,2,1.7
+265,Adan Huchot,GPU,750W Gold,455.49,1,2026-02-28,Credit Card,Shipped,3,1.8
+266,Bridgette Devonside,GPU,RTX 5060,758.97,4,2026-02-14,Cash,Shipped,2,3.0
+267,Glori Wyeth,Motherboard,750W Gold,435.36,2,2025-07-06,Cash,Delivered,3,2.7
+268,Sofie Feild,GPU,RTX 5060,646.31,1,2025-07-30,GCash,Shipped,1,1.7
+269,Angela Mudie,RAM,16GB DDR4,208.69,5,2025-08-04,PayPal,Cancelled,2,4.8
+270,Krystal Douce,RAM,16GB DDR4,386.2,3,2025-07-23,Credit Card,Shipped,1,2.8
+271,Ermengarde Greville,Motherboard,Ryzen 7 5700X3d,425.08,4,2025-05-15,GCash,Shipped,1,4.3
+272,Anson Robinett,RAM,Ryzen 7 5700X3d,962.58,2,2025-07-05,Credit Card,Shipped,1,3.8
+273,Marcos Bryant,CPU,RTX 5060,443.42,4,2025-11-13,PayPal,Delivered,2,3.5
+274,Terrie Ellaway,GPU,RTX 5060,498.17,5,2026-03-12,Cash,Processing,2,3.2
+275,Granny Hubbard,Power Supply,B550 Motherboard,884.86,4,2025-05-21,Cash,Delivered,1,1.4
+276,Shandee Thuillier,RAM,B550 Motherboard,537.74,3,2026-02-27,PayPal,Processing,1,3.8
+277,Hastie Beazey,Motherboard,750W Gold,474.91,3,2025-07-13,GCash,Cancelled,3,4.9
+278,Norri Hakking,Motherboard,750W Gold,327.27,3,2025-12-28,GCash,Processing,3,2.5
+279,Ivory Kernocke,Power Supply,Ryzen 7 5700X3d,955.06,4,2026-02-26,GCash,Shipped,2,3.9
+280,Gunner Vater,CPU,B550 Motherboard,582.43,1,2025-12-31,Cash,Cancelled,3,2.3
+281,Carie Loade,CPU,16GB DDR4,699.78,3,2025-11-17,Credit Card,Shipped,1,4.1
+282,Gavra Josebury,Motherboard,B550 Motherboard,499.25,4,2025-05-03,Credit Card,Delivered,2,3.6
+283,Kalli Guard,GPU,Ryzen 7 5700X3d,369.5,1,2025-05-27,GCash,Delivered,3,4.5
+284,Rosalind Pasque,CPU,B550 Motherboard,624.72,1,2026-03-25,PayPal,Shipped,3,4.8
+285,Terrill Vivian,CPU,RTX 5060,225.13,2,2025-12-12,PayPal,Shipped,3,3.4
+286,Josepha McCrow,Motherboard,Ryzen 7 5700X3d,705.97,4,2026-01-20,Cash,Cancelled,1,4.1
+287,Delmer Sidebotton,Power Supply,16GB DDR4,416.6,4,2026-03-26,Cash,Cancelled,3,4.9
+288,Amandi Fahrenbacher,RAM,B550 Motherboard,579.84,2,2026-01-22,Cash,Cancelled,1,1.2
+289,Haley Dyche,Motherboard,750W Gold,629.22,5,2025-06-06,Cash,Cancelled,3,3.7
+290,Andriana Druce,GPU,16GB DDR4,470.26,2,2025-10-06,PayPal,Shipped,3,3.3
+291,Corilla Memory,GPU,16GB DDR4,774.35,5,2026-01-11,Cash,Processing,2,1.9
+292,Arri Muge,RAM,16GB DDR4,544.98,4,2025-08-07,Credit Card,Cancelled,2,1.1
+293,Merla Vakhrushin,GPU,Ryzen 7 5700X3d,503.79,2,2026-01-01,Cash,Shipped,3,3.2
+294,Mendel Paulillo,RAM,B550 Motherboard,372.53,5,2026-01-25,PayPal,Processing,3,2.4
+295,Sioux Crusham,RAM,750W Gold,368.67,1,2025-05-12,PayPal,Cancelled,2,3.1
+296,Moise Hayler,CPU,16GB DDR4,472.71,4,2025-10-09,PayPal,Cancelled,2,3.1
+297,Corrie Imloch,CPU,16GB DDR4,275.38,2,2026-04-06,PayPal,Delivered,2,1.2
+298,Brinn Billin,RAM,B550 Motherboard,749.1,4,2025-05-30,Cash,Shipped,2,2.4
+299,Binny Sturch,RAM,16GB DDR4,978.98,2,2025-10-02,GCash,Cancelled,2,3.3
+300,Trina Brunsden,GPU,B550 Motherboard,576.03,4,2026-03-19,Credit Card,Shipped,1,1.8
+301,Tessa Brauninger,GPU,B550 Motherboard,453.63,2,2025-11-07,Cash,Cancelled,3,3.2
+302,Alan Busse,Power Supply,B550 Motherboard,396.94,4,2025-07-05,Cash,Delivered,1,2.9
+303,Aurelie Stockoe,Power Supply,Ryzen 7 5700X3d,989.42,1,2025-09-04,Credit Card,Shipped,2,3.3
+304,Leilah Minto,GPU,750W Gold,865.26,2,2025-07-26,GCash,Shipped,3,4.7
+305,Matthieu Lomath,Motherboard,RTX 5060,81.82,1,2025-06-09,PayPal,Shipped,3,1.3
+306,Pippy Jewes,RAM,B550 Motherboard,346.47,3,2026-02-28,Cash,Processing,2,1.4
+307,Dimitri Ruler,CPU,750W Gold,286.05,3,2026-04-04,Cash,Shipped,3,2.2
+308,Carilyn Sadd,Motherboard,B550 Motherboard,144.93,4,2025-06-23,GCash,Delivered,3,1.8
+309,Cristen Saffrin,Motherboard,16GB DDR4,942.99,3,2025-07-23,Credit Card,Delivered,1,4.5
+310,Fawn Lassey,Power Supply,Ryzen 7 5700X3d,61.05,5,2025-10-15,GCash,Processing,3,3.4
+311,Jyoti McInility,Power Supply,RTX 5060,415.91,5,2025-05-24,GCash,Processing,3,3.1
+312,Juliane Cossem,CPU,750W Gold,521.61,4,2026-02-08,Cash,Shipped,3,2.9
+313,Port Groucutt,Motherboard,Ryzen 7 5700X3d,474.17,4,2025-08-23,Cash,Processing,1,1.7
+314,Anna Fright,CPU,RTX 5060,662.83,2,2026-03-05,Credit Card,Delivered,3,2.1
+315,Kally Soltan,Motherboard,RTX 5060,401.05,1,2026-03-17,Cash,Processing,2,3.2
+316,Carrissa Gilardoni,GPU,16GB DDR4,494.98,3,2025-11-08,Credit Card,Delivered,1,3.2
+317,Gregor Canti,CPU,750W Gold,787.12,5,2025-08-24,Credit Card,Shipped,3,4.4
+318,Danita Mauger,Motherboard,Ryzen 7 5700X3d,950.57,3,2025-08-12,PayPal,Processing,1,5.0
+319,Ferdinande Dudney,RAM,Ryzen 7 5700X3d,879.95,5,2025-09-18,Cash,Delivered,3,2.8
+320,Riki McIsaac,GPU,16GB DDR4,757.83,3,2026-03-14,Cash,Delivered,3,1.9
+321,Annie Petrello,CPU,750W Gold,403.53,4,2026-03-13,PayPal,Shipped,3,1.7
+322,Mikey Ballingal,Motherboard,RTX 5060,589.57,3,2026-03-17,Cash,Processing,3,2.3
+323,Drusie Crispin,RAM,RTX 5060,716.14,3,2025-11-09,Credit Card,Processing,3,1.4
+324,Rhona Tzarkov,RAM,Ryzen 7 5700X3d,963.26,5,2025-09-18,GCash,Cancelled,3,3.1
+325,Ernie Insull,CPU,B550 Motherboard,114.1,3,2025-07-01,Cash,Cancelled,3,2.6
+326,Jemimah Frogley,Motherboard,RTX 5060,382.08,1,2026-03-22,Cash,Processing,2,3.0
+327,Elsbeth Parke,Motherboard,16GB DDR4,475.93,5,2025-07-16,Credit Card,Cancelled,3,1.2
+328,Didi Chanter,GPU,16GB DDR4,582.37,4,2025-04-28,Cash,Processing,2,1.6
+329,Sherm Quennell,Motherboard,Ryzen 7 5700X3d,407.37,3,2026-03-03,Credit Card,Delivered,2,3.2
+330,Isa Murney,RAM,16GB DDR4,777.03,1,2025-05-22,GCash,Processing,2,4.7
+331,Rudie Attaway,RAM,16GB DDR4,816.27,2,2025-06-15,PayPal,Delivered,3,2.9
+332,Auberon Snuggs,Motherboard,Ryzen 7 5700X3d,179.17,3,2025-11-28,Cash,Cancelled,3,2.7
+333,Townie Habard,RAM,Ryzen 7 5700X3d,170.3,4,2025-06-01,Cash,Processing,2,3.9
+334,Tessy McAlinden,Power Supply,RTX 5060,615.06,1,2025-07-01,GCash,Shipped,3,2.5
+335,Robinson Kardos-Stowe,RAM,B550 Motherboard,717.12,4,2025-08-07,Credit Card,Delivered,1,2.0
+336,Andy Vicary,Power Supply,RTX 5060,577.72,4,2025-12-17,Credit Card,Processing,2,4.5
+337,Bernice Ligertwood,GPU,Ryzen 7 5700X3d,711.74,4,2025-06-07,Credit Card,Processing,3,4.3
+338,Stafford Pietruszka,RAM,16GB DDR4,302.98,4,2026-03-23,Cash,Cancelled,2,1.0
+339,Carl Tiesman,RAM,B550 Motherboard,420.33,2,2026-03-21,Credit Card,Delivered,1,4.6
+340,Goran Totterdell,CPU,750W Gold,54.62,5,2025-10-22,PayPal,Processing,1,4.1
+341,Rob Truder,Motherboard,Ryzen 7 5700X3d,166.97,3,2026-01-15,Credit Card,Delivered,1,3.9
+342,Kristoffer Menere,Power Supply,Ryzen 7 5700X3d,163.1,5,2025-07-05,GCash,Cancelled,3,1.9
+343,Wilhelmina Easson,Motherboard,B550 Motherboard,215.84,2,2025-05-26,GCash,Cancelled,1,4.9
+344,Irving Tulloch,Motherboard,16GB DDR4,467.22,5,2025-06-18,Credit Card,Shipped,1,1.0
+345,Karlie Peakman,CPU,RTX 5060,292.59,5,2026-02-25,Cash,Shipped,2,3.0
+346,Garold De Santos,RAM,RTX 5060,410.66,5,2025-08-27,Cash,Cancelled,2,3.8
+347,Dick Hynson,Motherboard,RTX 5060,381.08,1,2025-04-27,Credit Card,Processing,3,2.7
+348,Yorgos Pladen,GPU,16GB DDR4,963.9,4,2025-05-25,PayPal,Delivered,3,4.4
+349,Levy Runnicles,Power Supply,16GB DDR4,593.25,5,2025-05-29,GCash,Delivered,3,2.4
+350,Dorrie Pyzer,CPU,750W Gold,149.5,4,2026-02-11,Credit Card,Processing,2,2.6
+351,Ellie Matthew,Motherboard,750W Gold,230.41,4,2026-04-17,Cash,Delivered,2,2.5
+352,Duke Yakushkev,GPU,B550 Motherboard,777.53,2,2026-02-12,Cash,Shipped,1,1.6
+353,Lorianne Stubbs,CPU,750W Gold,577.0,4,2025-11-30,GCash,Shipped,2,2.0
+354,Donny Kalinovich,Motherboard,RTX 5060,601.63,5,2025-09-20,Cash,Cancelled,3,3.8
+355,Esme Hanley,GPU,Ryzen 7 5700X3d,106.25,4,2025-05-04,Cash,Delivered,3,1.2
+356,Sherman Grabeham,GPU,B550 Motherboard,532.02,5,2025-05-23,Credit Card,Cancelled,1,3.3
+357,Obadiah Morrel,RAM,16GB DDR4,485.83,1,2026-02-06,GCash,Delivered,2,3.9
+358,Sanders Mattersley,GPU,RTX 5060,581.4,2,2025-06-26,Credit Card,Shipped,1,1.4
+359,Pierrette Lamborne,RAM,RTX 5060,207.97,2,2026-02-08,Cash,Delivered,3,5.0
+360,Tuesday Guyver,CPU,750W Gold,689.48,4,2026-02-25,GCash,Shipped,3,2.3
+361,Lil Meiner,CPU,750W Gold,571.99,3,2025-10-27,Cash,Delivered,2,3.5
+362,Marti Tolley,RAM,Ryzen 7 5700X3d,762.07,3,2025-08-20,PayPal,Cancelled,3,1.5
+363,Hagan Kemmish,RAM,750W Gold,316.37,4,2025-08-16,PayPal,Cancelled,3,1.7
+364,Vivia Slater,Power Supply,RTX 5060,422.59,4,2026-03-04,GCash,Processing,1,4.5
+365,Rosina Schwand,Power Supply,16GB DDR4,150.7,4,2026-01-31,PayPal,Cancelled,3,1.5
+366,Isiahi Muldoon,CPU,750W Gold,291.53,3,2026-04-19,GCash,Cancelled,2,3.2
+367,Barclay Cowburn,GPU,16GB DDR4,563.6,1,2025-09-26,Credit Card,Processing,2,2.4
+368,Imogen Stryde,Power Supply,B550 Motherboard,503.67,5,2025-09-17,Cash,Delivered,3,1.6
+369,Pepe Corde,Motherboard,Ryzen 7 5700X3d,775.33,4,2025-09-02,GCash,Processing,1,1.6
+370,Gracia Mousdall,CPU,16GB DDR4,287.34,1,2025-08-01,Credit Card,Processing,2,4.7
+371,Ad Byron,Power Supply,Ryzen 7 5700X3d,503.6,2,2026-01-07,PayPal,Processing,1,2.5
+372,Lorie Boys,Power Supply,RTX 5060,398.84,4,2025-08-11,GCash,Cancelled,3,1.2
+373,Boigie Bird,RAM,750W Gold,275.07,2,2026-02-25,Credit Card,Delivered,2,2.6
+374,Abbey Emloch,GPU,750W Gold,615.6,4,2026-01-26,PayPal,Cancelled,1,4.8
+375,Brande Willard,Motherboard,Ryzen 7 5700X3d,80.1,2,2026-03-13,Credit Card,Shipped,1,1.8
+376,Boote Barnbrook,GPU,Ryzen 7 5700X3d,640.98,1,2025-06-26,Credit Card,Cancelled,1,3.6
+377,Sosanna Parnaby,Power Supply,B550 Motherboard,119.55,4,2025-12-12,PayPal,Delivered,2,3.1
+378,Hewe Minney,GPU,RTX 5060,96.37,1,2026-03-15,GCash,Processing,3,2.4
+379,Thomas Maingot,CPU,Ryzen 7 5700X3d,607.94,4,2025-07-20,PayPal,Processing,1,1.6
+380,Barnie Gabbotts,Power Supply,RTX 5060,52.91,1,2025-05-18,PayPal,Delivered,2,2.8
+381,Chrissy Pidgen,Motherboard,750W Gold,593.67,5,2025-08-29,Credit Card,Cancelled,3,4.0
+382,Vonnie Kasher,CPU,750W Gold,381.29,4,2026-03-20,Credit Card,Processing,3,3.3
+383,Carly Tooker,RAM,750W Gold,682.05,4,2025-08-06,Cash,Processing,2,3.5
+384,Aldwin Paulon,Power Supply,750W Gold,445.55,5,2026-03-29,GCash,Shipped,3,3.9
+385,Aymer Dahlman,RAM,750W Gold,163.52,1,2025-09-22,Credit Card,Shipped,2,1.1
+386,Burk Mattingly,GPU,Ryzen 7 5700X3d,903.0,5,2025-12-27,PayPal,Delivered,1,3.7
+387,Adelina Mattiessen,GPU,Ryzen 7 5700X3d,365.16,4,2025-10-16,GCash,Delivered,2,2.6
+388,Faye Reder,CPU,RTX 5060,772.82,4,2025-09-25,Cash,Shipped,1,4.2
+389,Ulrika Busfield,GPU,Ryzen 7 5700X3d,381.0,5,2026-03-24,Credit Card,Shipped,2,2.8
+390,Karlis Uphill,RAM,B550 Motherboard,986.87,1,2026-03-11,Credit Card,Delivered,1,4.6
+391,Sherlocke Hackelton,CPU,750W Gold,933.88,3,2025-12-15,Cash,Delivered,2,2.1
+392,Erek Hellens,CPU,Ryzen 7 5700X3d,747.11,4,2026-02-13,GCash,Delivered,3,3.9
+393,Ginger Vynoll,GPU,Ryzen 7 5700X3d,163.3,2,2025-11-09,PayPal,Processing,2,1.2
+394,Dougie Dimitriou,GPU,Ryzen 7 5700X3d,839.49,5,2025-07-24,Cash,Delivered,2,2.6
+395,Betsey Legate,Motherboard,B550 Motherboard,711.99,5,2026-04-03,Credit Card,Processing,1,2.7
+396,Kirby Maylam,CPU,16GB DDR4,325.26,3,2025-05-05,Cash,Delivered,3,2.4
+397,Breena Deville,GPU,RTX 5060,478.48,5,2025-05-20,Cash,Processing,2,4.6
+398,Shaw Allom,GPU,750W Gold,660.65,3,2026-04-20,Cash,Processing,3,3.8
+399,Tate Ryce,GPU,Ryzen 7 5700X3d,473.63,4,2025-12-30,Credit Card,Shipped,3,3.6
+400,Valaria Jenk,RAM,RTX 5060,163.12,3,2025-11-18,GCash,Processing,1,1.5
+401,Dorella Cluatt,Power Supply,16GB DDR4,630.61,3,2026-04-16,Credit Card,Processing,3,1.4
+402,Ingram Beardsell,Motherboard,B550 Motherboard,512.73,2,2025-11-19,Credit Card,Processing,1,1.1
+403,Greggory Riccardi,GPU,16GB DDR4,646.71,4,2025-06-23,Cash,Cancelled,2,2.8
+404,George Battie,Motherboard,16GB DDR4,85.91,3,2026-03-12,PayPal,Shipped,2,3.4
+405,Hadria Hidderley,Motherboard,RTX 5060,858.08,2,2025-08-03,Credit Card,Cancelled,2,3.6
+406,Hugo Yeldham,Power Supply,16GB DDR4,678.03,4,2026-04-24,PayPal,Delivered,3,1.4
+407,Ericka Jinks,CPU,750W Gold,780.58,4,2025-12-15,GCash,Delivered,1,1.9
+408,Hanny Buzine,CPU,750W Gold,216.26,1,2025-09-05,Cash,Processing,3,4.6
+409,Andriana Bonick,GPU,RTX 5060,507.49,1,2025-09-03,PayPal,Cancelled,3,2.5
+410,Joaquin O'Hagerty,GPU,16GB DDR4,954.35,3,2025-09-09,Cash,Shipped,2,2.6
+411,Gale Edinboro,CPU,B550 Motherboard,640.15,3,2025-05-16,Credit Card,Shipped,3,5.0
+412,Stanfield Lankester,Motherboard,B550 Motherboard,585.52,3,2025-05-24,GCash,Shipped,1,2.9
+413,Korney Ysson,GPU,16GB DDR4,916.02,2,2025-05-01,GCash,Delivered,1,1.3
+414,Carlynn Amber,Motherboard,750W Gold,476.41,3,2025-12-13,PayPal,Processing,3,1.5
+415,Leona Turgoose,Motherboard,RTX 5060,481.86,3,2025-05-20,PayPal,Delivered,2,2.2
+416,Karina Morston,RAM,Ryzen 7 5700X3d,142.21,2,2025-10-16,Cash,Cancelled,3,4.4
+417,Opal Bernette,Power Supply,B550 Motherboard,195.51,2,2026-03-12,Cash,Processing,1,3.8
+418,Anneliese Askwith,Power Supply,B550 Motherboard,695.67,2,2025-10-04,GCash,Cancelled,3,2.8
+419,Larine Bilson,CPU,Ryzen 7 5700X3d,683.87,1,2026-04-09,GCash,Shipped,1,3.9
+420,Myrah Lamport,RAM,RTX 5060,93.38,1,2025-11-24,GCash,Cancelled,1,1.0
+421,Ericha Mc Menamin,Power Supply,RTX 5060,863.32,1,2025-10-19,PayPal,Cancelled,1,4.2
+422,Anthia Shortland,CPU,RTX 5060,522.76,3,2025-09-26,Cash,Cancelled,1,3.2
+423,Brittni Ferrolli,Power Supply,B550 Motherboard,217.92,4,2025-10-09,GCash,Shipped,3,3.5
+424,Riobard Le Fevre,RAM,16GB DDR4,804.84,5,2026-03-04,GCash,Cancelled,2,1.8
+425,Florri Marchiso,Power Supply,750W Gold,316.41,3,2025-05-25,PayPal,Shipped,3,2.9
+426,Genni Nowaczyk,Power Supply,Ryzen 7 5700X3d,932.58,1,2025-05-04,Credit Card,Shipped,2,4.5
+427,Fleurette Patriskson,GPU,750W Gold,209.21,3,2026-02-10,Credit Card,Cancelled,3,1.4
+428,Winifield Prestner,GPU,16GB DDR4,493.05,4,2026-04-23,GCash,Processing,3,1.7
+429,Elden Dutnall,Motherboard,16GB DDR4,238.31,5,2026-02-14,GCash,Cancelled,2,2.9
+430,Hans Overington,Motherboard,RTX 5060,562.03,4,2025-06-15,Cash,Processing,1,1.6
+431,Skippie Minogue,GPU,RTX 5060,453.23,4,2025-07-15,PayPal,Shipped,3,2.6
+432,Timothy Rigts,Motherboard,16GB DDR4,933.85,4,2025-11-17,Cash,Processing,3,3.0
+433,Thomasa Hills,CPU,RTX 5060,299.31,4,2026-01-14,GCash,Cancelled,1,2.8
+434,Rozella Cahillane,Motherboard,B550 Motherboard,553.43,1,2025-07-16,GCash,Shipped,3,4.0
+435,Rosaleen Simper,CPU,B550 Motherboard,917.6,2,2026-03-21,Credit Card,Delivered,1,3.4
+436,Bent Drains,Motherboard,16GB DDR4,590.06,4,2026-03-07,GCash,Delivered,2,1.8
+437,Pearce Laye,Motherboard,Ryzen 7 5700X3d,957.85,2,2025-09-13,Credit Card,Delivered,2,4.4
+438,Amaleta Deamer,RAM,16GB DDR4,820.82,2,2026-02-25,GCash,Shipped,1,1.7
+439,Dun Bradbrook,CPU,750W Gold,162.19,4,2026-02-03,Cash,Processing,3,2.7
+440,Edna Caldron,RAM,B550 Motherboard,819.03,3,2025-12-27,PayPal,Delivered,3,2.2
+441,Kirsti Sydney,Power Supply,16GB DDR4,860.16,1,2025-10-23,PayPal,Processing,2,2.0
+442,Dorothy Bridgwood,RAM,16GB DDR4,288.01,2,2025-10-09,PayPal,Processing,3,3.6
+443,Angel Banbrigge,Power Supply,750W Gold,427.94,3,2025-12-21,Cash,Cancelled,1,4.6
+444,Nester Ivamy,Power Supply,Ryzen 7 5700X3d,538.46,5,2025-09-15,GCash,Cancelled,3,3.4
+445,Peri Gotcher,GPU,16GB DDR4,409.11,4,2025-10-23,PayPal,Processing,1,2.4
+446,Cody Oleszcuk,Power Supply,750W Gold,94.18,5,2026-01-11,GCash,Processing,1,2.3
+447,Alla Monte,GPU,B550 Motherboard,820.81,1,2025-07-18,PayPal,Cancelled,3,1.4
+448,Leonard Devin,CPU,16GB DDR4,808.36,4,2025-12-06,GCash,Delivered,2,1.5
+449,Bevan McKea,GPU,RTX 5060,683.82,4,2025-07-22,GCash,Cancelled,2,1.7
+450,Fairlie Wellings,CPU,B550 Motherboard,153.68,5,2026-01-04,Cash,Shipped,3,3.6
+451,Alisander Gorman,GPU,Ryzen 7 5700X3d,350.65,2,2025-12-01,Cash,Delivered,1,1.0
+452,Iorgo Woodford,Motherboard,16GB DDR4,546.25,2,2025-11-12,Credit Card,Delivered,2,2.1
+453,Leese Spaxman,CPU,B550 Motherboard,370.22,4,2025-11-03,PayPal,Cancelled,3,2.0
+454,Greggory Andrey,CPU,RTX 5060,861.9,4,2025-07-16,Credit Card,Shipped,3,1.1
+455,Jorrie Dugood,CPU,RTX 5060,351.72,2,2025-09-14,GCash,Processing,1,3.8
+456,Trescha Bunn,Power Supply,B550 Motherboard,233.63,5,2025-09-17,GCash,Delivered,3,2.5
+457,Aurora Beelby,CPU,Ryzen 7 5700X3d,630.48,2,2025-12-24,PayPal,Cancelled,3,4.1
+458,Skipp Toppin,Power Supply,16GB DDR4,596.37,1,2026-04-21,PayPal,Shipped,1,1.9
+459,Cathee Boggers,CPU,B550 Motherboard,606.52,3,2025-11-24,Cash,Delivered,3,1.3
+460,Franky Rodgerson,GPU,B550 Motherboard,565.94,4,2026-02-06,PayPal,Shipped,3,2.7
+461,Giacobo Peters,Motherboard,B550 Motherboard,114.03,3,2025-07-01,Cash,Processing,3,1.9
+462,Hasty MacGaffey,RAM,16GB DDR4,327.64,1,2025-12-20,PayPal,Cancelled,3,2.4
+463,Cassey Caplis,RAM,B550 Motherboard,599.8,2,2025-11-14,Cash,Shipped,2,3.9
+464,Cicily Batchelor,Motherboard,750W Gold,166.21,3,2025-06-12,GCash,Cancelled,1,2.4
+465,Marje Bushnell,Power Supply,RTX 5060,184.81,5,2026-04-09,PayPal,Shipped,2,4.3
+466,Dominica Brodnecke,RAM,750W Gold,760.47,3,2025-09-27,Credit Card,Cancelled,1,3.4
+467,Alli Rubinovici,CPU,B550 Motherboard,831.82,3,2025-05-10,Cash,Cancelled,1,3.8
+468,Coralyn Larraway,CPU,16GB DDR4,898.03,5,2025-06-27,Credit Card,Cancelled,2,3.9
+469,Leigha MacBean,Power Supply,B550 Motherboard,965.3,1,2025-11-26,GCash,Shipped,1,2.7
+470,Laurens Leheude,Motherboard,B550 Motherboard,624.82,5,2026-01-11,Cash,Delivered,1,4.4
+471,Briney Searight,CPU,Ryzen 7 5700X3d,250.42,4,2025-05-07,PayPal,Shipped,2,2.8
+472,Jenni Bushrod,GPU,Ryzen 7 5700X3d,173.25,4,2026-03-31,PayPal,Processing,1,1.4
+473,Sal Sarle,GPU,B550 Motherboard,989.32,2,2026-02-20,Credit Card,Delivered,2,5.0
+474,Babbette Esch,CPU,B550 Motherboard,194.15,2,2025-10-14,PayPal,Processing,1,3.8
+475,Claudio Vasyunichev,CPU,750W Gold,120.59,4,2026-02-11,GCash,Shipped,2,4.8
+476,Ludovico Balmforth,GPU,Ryzen 7 5700X3d,638.73,2,2025-08-01,GCash,Shipped,3,2.6
+477,Tracey Cisar,CPU,Ryzen 7 5700X3d,786.47,5,2026-01-25,PayPal,Processing,3,3.8
+478,Valma Watt,Motherboard,B550 Motherboard,164.83,3,2026-02-15,GCash,Delivered,3,1.2
+479,Izzy Lyburn,Motherboard,RTX 5060,581.76,3,2025-07-16,Cash,Delivered,3,3.4
+480,Debra Sharratt,Motherboard,750W Gold,287.88,2,2025-06-06,Cash,Cancelled,3,3.9
+481,Laurence Faughnan,Motherboard,B550 Motherboard,192.67,3,2025-09-19,Cash,Shipped,2,1.3
+482,Adaline Burberry,RAM,Ryzen 7 5700X3d,489.77,5,2025-05-24,PayPal,Shipped,2,1.9
+483,Robbin Versey,Motherboard,RTX 5060,605.51,5,2025-09-19,GCash,Processing,1,3.8
+484,Samara Sacaze,RAM,750W Gold,916.67,3,2025-09-02,GCash,Cancelled,1,4.8
+485,Tanitansy Hyde-Chambers,GPU,Ryzen 7 5700X3d,343.46,5,2025-10-11,GCash,Cancelled,2,3.5
+486,Happy Mettricke,CPU,16GB DDR4,587.32,2,2025-11-26,Credit Card,Processing,1,2.8
+487,Marjy Garmey,GPU,RTX 5060,972.35,2,2025-12-02,PayPal,Delivered,1,4.4
+488,Cindi Rawcliffe,Power Supply,Ryzen 7 5700X3d,823.67,4,2026-01-29,GCash,Processing,2,2.6
+489,Kennith Tailby,Motherboard,16GB DDR4,547.14,1,2026-01-10,GCash,Delivered,3,2.8
+490,Theodoric Nelle,CPU,Ryzen 7 5700X3d,443.27,1,2025-12-01,Credit Card,Delivered,2,3.6
+491,Kassandra Baudouin,RAM,Ryzen 7 5700X3d,308.66,1,2025-04-29,Cash,Delivered,3,2.3
+492,Torrey De Banke,CPU,16GB DDR4,865.05,2,2026-04-23,GCash,Cancelled,1,3.9
+493,Roxana Marjoram,Motherboard,B550 Motherboard,234.25,1,2025-05-01,Cash,Processing,3,4.7
+494,Ira Darwen,RAM,750W Gold,651.62,5,2025-09-05,PayPal,Processing,2,2.6
+495,Israel Parken,Motherboard,RTX 5060,213.93,3,2025-07-09,Credit Card,Cancelled,2,1.5
+496,Maryjane Luty,Power Supply,750W Gold,380.4,1,2026-03-27,Cash,Shipped,2,4.7
+497,Sherm Robjohns,Motherboard,B550 Motherboard,783.01,5,2025-06-10,PayPal,Processing,3,3.0
+498,Aharon Tooke,CPU,B550 Motherboard,680.51,3,2026-04-24,Cash,Shipped,1,4.8
+499,Aleen Churms,Power Supply,750W Gold,95.01,4,2025-07-25,PayPal,Shipped,3,2.9
+500,Alastair Ubsdell,RAM,RTX 5060,583.19,3,2025-09-06,Cash,Shipped,3,3.3
+501,Klaus Cree,Power Supply,B550 Motherboard,918.04,1,2025-07-19,PayPal,Delivered,1,4.0
+502,Tanitansy Siccombe,Motherboard,750W Gold,974.38,2,2026-02-10,Credit Card,Delivered,1,1.6
+503,Crawford McCaster,Power Supply,B550 Motherboard,536.43,2,2025-07-18,GCash,Processing,1,3.3
+504,Danette Slucock,Power Supply,16GB DDR4,946.39,5,2025-08-30,Credit Card,Cancelled,1,3.1
+505,Rachel Pantone,Motherboard,750W Gold,892.44,3,2025-07-05,Cash,Cancelled,3,4.2
+506,Forrester Salomon,RAM,750W Gold,357.06,1,2026-01-26,Cash,Shipped,3,2.9
+507,Janina Carson,Motherboard,16GB DDR4,703.03,2,2026-03-15,PayPal,Delivered,1,4.0
+508,Burke Milverton,Motherboard,750W Gold,582.41,5,2025-05-15,PayPal,Shipped,3,3.3
+509,Dimitri Prahm,Motherboard,16GB DDR4,370.24,1,2025-11-28,Credit Card,Cancelled,3,1.2
+510,Nelie Beever,GPU,16GB DDR4,482.43,5,2025-07-26,GCash,Cancelled,3,1.9
+511,Rene Ingamells,Power Supply,Ryzen 7 5700X3d,611.6,1,2025-09-04,PayPal,Processing,3,4.9
+512,Karissa Autrie,GPU,RTX 5060,243.83,3,2026-02-04,Cash,Delivered,2,1.8
+513,Zebulon Matchett,GPU,RTX 5060,992.69,3,2025-05-27,GCash,Cancelled,2,4.9
+514,Denis Edwards,CPU,B550 Motherboard,256.49,2,2025-09-16,Cash,Processing,2,3.4
+515,Octavius Havock,Motherboard,B550 Motherboard,859.33,4,2025-12-03,Credit Card,Cancelled,3,2.0
+516,Libby Shyres,Power Supply,16GB DDR4,588.72,5,2025-08-11,PayPal,Delivered,2,1.8
+517,Derick Weeks,Power Supply,16GB DDR4,777.65,1,2026-01-18,PayPal,Shipped,2,1.4
+518,Margie Lafrentz,Power Supply,Ryzen 7 5700X3d,883.42,1,2025-06-17,GCash,Delivered,2,4.6
+519,Lexie Twidle,CPU,B550 Motherboard,277.17,5,2025-12-26,PayPal,Cancelled,1,3.4
+520,Christiano Weatherup,Power Supply,Ryzen 7 5700X3d,861.18,4,2026-02-28,Credit Card,Shipped,2,3.5
+521,Kermie Bachellier,RAM,16GB DDR4,988.72,2,2025-05-07,GCash,Shipped,3,3.1
+522,Blondell Yoxall,Motherboard,B550 Motherboard,740.86,3,2025-09-19,PayPal,Cancelled,2,1.9
+523,Imogene Borgnol,Power Supply,RTX 5060,416.97,4,2026-01-19,Credit Card,Delivered,3,4.6
+524,Evonne Hessay,Power Supply,16GB DDR4,182.1,2,2025-11-07,Cash,Delivered,2,3.4
+525,Harv Ortzen,Power Supply,B550 Motherboard,363.6,5,2025-07-29,Credit Card,Delivered,3,4.2
+526,Hashim Cowderoy,GPU,Ryzen 7 5700X3d,446.68,1,2025-07-03,Credit Card,Cancelled,3,3.2
+527,Salvidor Somner,RAM,B550 Motherboard,594.13,5,2025-05-12,Cash,Delivered,3,2.5
+528,Pooh Donhardt,RAM,16GB DDR4,401.99,3,2025-05-10,PayPal,Shipped,1,1.5
+529,Claiborn Claughton,GPU,RTX 5060,131.87,5,2025-11-29,Credit Card,Shipped,3,2.9
+530,Alfons Liggens,RAM,16GB DDR4,641.25,3,2025-05-09,PayPal,Processing,1,4.3
+531,Caria Porritt,GPU,16GB DDR4,782.01,2,2025-11-30,PayPal,Cancelled,1,1.3
+532,Kissie Ruperto,Motherboard,RTX 5060,388.52,3,2025-11-13,PayPal,Delivered,1,2.6
+533,Susy Fideler,GPU,RTX 5060,427.51,4,2025-09-24,PayPal,Delivered,1,1.9
+534,Tabitha Ivanyushin,Power Supply,16GB DDR4,478.3,5,2025-06-30,GCash,Processing,2,4.0
+535,Kristy Roglieri,CPU,16GB DDR4,649.66,2,2025-12-21,Cash,Processing,2,4.3
+536,Hayley Pattemore,CPU,B550 Motherboard,725.81,1,2026-03-12,Cash,Delivered,2,2.5
+537,Lana Agostini,GPU,Ryzen 7 5700X3d,989.82,1,2026-03-24,Credit Card,Shipped,1,4.6
+538,Giff Johnston,Motherboard,16GB DDR4,551.43,1,2026-04-06,GCash,Delivered,3,3.6
+539,Dorella Coulton,GPU,Ryzen 7 5700X3d,668.81,1,2026-04-03,GCash,Processing,2,2.8
+540,Clem Huot,Power Supply,RTX 5060,622.95,5,2025-12-14,GCash,Shipped,1,1.5
+541,Jacinda Kraft,Power Supply,Ryzen 7 5700X3d,318.35,3,2025-11-17,Credit Card,Cancelled,3,4.4
+542,Way Aston,GPU,B550 Motherboard,104.36,1,2026-02-16,Credit Card,Delivered,3,2.9
+543,Celestia Ockleshaw,GPU,750W Gold,300.17,1,2025-12-17,Credit Card,Delivered,1,4.1
+544,Ignaz Drewett,Motherboard,Ryzen 7 5700X3d,153.63,2,2025-12-12,Credit Card,Cancelled,1,3.9
+545,Koenraad Doodson,CPU,B550 Motherboard,592.84,1,2026-04-19,Cash,Processing,3,4.2
+546,Jed Fentem,CPU,RTX 5060,417.66,1,2025-04-29,GCash,Delivered,1,3.3
+547,Lianne Evers,Power Supply,750W Gold,409.37,3,2025-04-28,PayPal,Delivered,3,2.2
+548,Ros Cashley,Power Supply,Ryzen 7 5700X3d,668.35,1,2025-12-17,Credit Card,Shipped,2,1.8
+549,Aldis Barley,RAM,750W Gold,671.93,5,2025-08-01,GCash,Processing,1,3.6
+550,Wiatt Morsom,GPU,750W Gold,100.98,2,2026-04-04,Credit Card,Processing,2,3.2
+551,Seymour Dominelli,RAM,Ryzen 7 5700X3d,902.18,3,2026-03-18,PayPal,Cancelled,1,4.9
+552,Priscilla Stileman,CPU,Ryzen 7 5700X3d,421.88,2,2025-09-27,GCash,Delivered,3,2.4
+553,Sydney Yantsev,Power Supply,Ryzen 7 5700X3d,490.17,3,2025-05-03,GCash,Processing,1,1.4
+554,Foss Vennard,CPU,16GB DDR4,143.05,1,2025-10-19,Credit Card,Cancelled,3,1.8
+555,Daisey Cornes,RAM,B550 Motherboard,759.27,2,2025-10-12,Cash,Processing,2,2.1
+556,Brandtr Giorgielli,CPU,Ryzen 7 5700X3d,854.92,3,2025-09-01,Cash,Cancelled,2,4.5
+557,Franciska McElree,GPU,16GB DDR4,166.6,1,2025-10-27,Cash,Cancelled,3,3.0
+558,Inge Braine,Power Supply,16GB DDR4,293.24,5,2025-12-05,Cash,Shipped,2,2.0
+559,Raff Philp,Power Supply,750W Gold,831.76,3,2025-12-18,GCash,Delivered,2,3.1
+560,Holly-anne Antoszewski,CPU,750W Gold,782.03,4,2026-03-02,PayPal,Processing,1,3.5
+561,Audrye Setchfield,Motherboard,16GB DDR4,319.84,3,2026-02-04,GCash,Processing,2,2.2
+562,Gabriella Burnhams,GPU,RTX 5060,833.37,1,2025-12-06,Cash,Shipped,3,2.8
+563,Rollin Harmeston,CPU,750W Gold,145.28,4,2025-08-19,GCash,Delivered,2,4.0
+564,Jonell Kleinstern,CPU,750W Gold,332.24,3,2026-01-05,GCash,Cancelled,3,3.5
+565,Gayla Karpychev,CPU,RTX 5060,298.81,2,2025-12-30,PayPal,Cancelled,3,3.0
+566,Kenny Pock,Power Supply,750W Gold,591.32,4,2025-10-24,Cash,Shipped,1,3.5
+567,Mommy Beggio,CPU,RTX 5060,744.62,5,2026-02-07,Cash,Shipped,1,2.0
+568,Mikey Jasper,CPU,Ryzen 7 5700X3d,288.15,3,2025-12-27,GCash,Delivered,2,4.5
+569,Bev Duiguid,Motherboard,Ryzen 7 5700X3d,210.43,2,2025-10-27,Cash,Delivered,3,4.5
+570,Carmel Schaffel,RAM,750W Gold,776.7,1,2025-11-24,Cash,Delivered,3,2.7
+571,Marchelle Binstead,Motherboard,750W Gold,629.81,3,2025-11-14,Cash,Shipped,3,5.0
+572,Daile Jordin,CPU,Ryzen 7 5700X3d,579.0,1,2025-06-04,Credit Card,Cancelled,2,3.4
+573,Dedie Goodee,CPU,750W Gold,429.72,2,2025-09-18,Cash,Processing,1,5.0
+574,Demetria Matt,CPU,750W Gold,372.98,3,2025-10-22,GCash,Cancelled,3,3.3
+575,Faye Hillam,GPU,B550 Motherboard,300.46,1,2026-02-02,PayPal,Delivered,3,1.7
+576,Merci Miner,Power Supply,B550 Motherboard,956.19,3,2025-06-07,GCash,Delivered,2,1.2
+577,Griswold Roseaman,Motherboard,750W Gold,457.78,3,2025-12-29,GCash,Cancelled,3,4.9
+578,Gennie Tabord,RAM,16GB DDR4,483.96,4,2026-02-13,PayPal,Delivered,2,2.2
+579,Rena Ruberry,Power Supply,B550 Motherboard,160.87,1,2026-02-16,PayPal,Delivered,1,1.7
+580,Bran Huitson,Motherboard,16GB DDR4,949.26,3,2025-12-09,Cash,Processing,1,2.9
+581,Janela Sandes,CPU,16GB DDR4,858.87,2,2026-04-04,Cash,Cancelled,2,3.1
+582,Niven Fielders,Power Supply,Ryzen 7 5700X3d,692.94,5,2026-03-02,GCash,Cancelled,1,4.4
+583,Brianna Lilford,RAM,750W Gold,981.47,2,2025-09-17,PayPal,Processing,2,2.2
+584,Gerrard Summerside,GPU,RTX 5060,516.73,5,2025-09-23,GCash,Processing,3,2.4
+585,Lucius Gobourn,Power Supply,B550 Motherboard,670.04,3,2025-12-14,PayPal,Cancelled,3,3.7
+586,Kimball Flaubert,GPU,B550 Motherboard,990.93,3,2025-08-04,PayPal,Processing,2,1.3
+587,Gwenni Burford,GPU,Ryzen 7 5700X3d,430.84,1,2025-08-20,GCash,Cancelled,3,2.3
+588,Humberto Sawkins,Power Supply,Ryzen 7 5700X3d,298.28,1,2025-12-26,PayPal,Processing,2,1.8
+589,Dominique Tirte,RAM,16GB DDR4,165.26,4,2025-10-13,GCash,Shipped,3,3.5
+590,Sherwin Pattini,Motherboard,B550 Motherboard,404.26,3,2025-12-22,Cash,Processing,2,4.3
+591,Alfons Maciak,CPU,Ryzen 7 5700X3d,831.47,1,2025-06-29,PayPal,Cancelled,2,2.8
+592,Maxie Pren,CPU,750W Gold,261.42,1,2026-04-13,GCash,Shipped,2,1.5
+593,Gustavo Gladwin,CPU,16GB DDR4,294.65,4,2025-10-13,GCash,Shipped,2,1.4
+594,Brandais Sanney,RAM,B550 Motherboard,718.77,4,2025-06-30,GCash,Delivered,1,4.1
+595,Angelia Dormer,Power Supply,B550 Motherboard,928.38,2,2026-01-10,PayPal,Cancelled,1,2.7
+596,Frederica Sackur,Power Supply,Ryzen 7 5700X3d,159.02,4,2025-10-14,GCash,Processing,3,4.6
+597,Byrom Waddie,RAM,16GB DDR4,199.34,2,2026-03-09,PayPal,Processing,1,2.6
+598,Shirl Abthorpe,Power Supply,Ryzen 7 5700X3d,118.01,2,2025-12-25,PayPal,Delivered,3,3.8
+599,Selie Hamblyn,CPU,Ryzen 7 5700X3d,794.31,1,2026-03-11,PayPal,Cancelled,2,2.5
+600,Selle Crosfield,RAM,B550 Motherboard,384.45,4,2025-12-16,Credit Card,Delivered,3,2.1
+601,Mellisent Bonsale,CPU,B550 Motherboard,631.73,2,2026-04-10,PayPal,Delivered,2,2.4
+602,Trina Turban,Power Supply,16GB DDR4,661.83,1,2025-10-07,Cash,Cancelled,1,1.9
+603,Ottilie MacGray,GPU,B550 Motherboard,371.0,1,2025-12-20,Cash,Cancelled,1,1.1
+604,Gunter Medland,GPU,750W Gold,470.71,2,2025-08-18,PayPal,Shipped,3,4.9
+605,Ann Parell,CPU,Ryzen 7 5700X3d,674.5,5,2026-03-29,PayPal,Shipped,2,3.0
+606,Jasmina Ellice,GPU,B550 Motherboard,672.51,4,2026-04-09,Credit Card,Processing,2,1.5
+607,Shay Lambregts,RAM,Ryzen 7 5700X3d,268.42,4,2025-11-13,GCash,Processing,3,4.9
+608,Cary Motion,RAM,Ryzen 7 5700X3d,157.42,3,2025-05-06,Credit Card,Processing,2,4.4
+609,Merry Lydall,CPU,750W Gold,681.58,4,2025-05-03,Credit Card,Delivered,1,3.5
+610,Yvette Vaughten,RAM,B550 Motherboard,87.68,3,2025-10-24,Credit Card,Delivered,2,2.1
+611,Feliza Tother,GPU,750W Gold,913.47,5,2025-10-20,Credit Card,Processing,1,3.0
+612,Brigitta Androlli,Motherboard,16GB DDR4,229.67,1,2025-08-16,GCash,Cancelled,2,2.8
+613,Carl Dearan,GPU,16GB DDR4,532.39,5,2025-12-29,GCash,Shipped,2,4.3
+614,Merci Barnwill,CPU,750W Gold,726.88,4,2025-08-20,PayPal,Shipped,2,4.2
+615,Aryn Franey,GPU,RTX 5060,948.99,5,2026-03-27,GCash,Processing,2,2.7
+616,Sherman Aspden,CPU,Ryzen 7 5700X3d,315.39,2,2025-09-16,PayPal,Shipped,1,3.2
+617,Trever Daffey,RAM,750W Gold,394.6,5,2025-09-05,Cash,Shipped,3,1.2
+618,Joelynn Kinnane,Motherboard,Ryzen 7 5700X3d,807.7,1,2025-11-16,PayPal,Processing,2,4.7
+619,Eliot Vigers,Power Supply,Ryzen 7 5700X3d,65.16,2,2025-05-08,Cash,Delivered,1,4.4
+620,Meier Rollins,Power Supply,RTX 5060,832.73,1,2025-05-31,Credit Card,Shipped,1,4.0
+621,Lenora Gillam,GPU,B550 Motherboard,991.81,4,2026-04-02,GCash,Shipped,3,4.1
+622,Vite Carrel,CPU,Ryzen 7 5700X3d,942.61,4,2026-03-26,Credit Card,Processing,3,2.8
+623,Mel McKomb,CPU,16GB DDR4,193.79,5,2025-06-13,Credit Card,Cancelled,3,4.6
+624,Blithe Beal,Motherboard,RTX 5060,709.92,3,2025-10-07,Credit Card,Shipped,1,2.6
+625,Rafaela Hardstaff,RAM,16GB DDR4,399.76,1,2025-09-02,Cash,Shipped,2,4.9
+626,Edlin Kleinstern,Motherboard,RTX 5060,646.6,1,2026-04-04,GCash,Delivered,3,2.2
+627,Susette Pendergrast,RAM,16GB DDR4,364.41,5,2026-02-27,PayPal,Cancelled,1,1.2
+628,Franchot Tommaseo,Motherboard,RTX 5060,902.34,1,2025-10-15,Credit Card,Shipped,3,3.5
+629,Catarina Masselin,Motherboard,750W Gold,423.53,2,2026-03-04,PayPal,Processing,1,4.6
+630,Odessa Londing,Power Supply,RTX 5060,232.63,2,2026-03-14,Credit Card,Cancelled,1,2.6
+631,Ingmar Moller,GPU,16GB DDR4,962.97,1,2025-11-14,GCash,Processing,2,3.9
+632,Clarey Monan,Motherboard,RTX 5060,300.57,4,2025-07-09,PayPal,Delivered,2,4.4
+633,Crissy Piesing,CPU,B550 Motherboard,911.12,2,2025-06-18,PayPal,Cancelled,2,4.0
+634,Gage Librey,GPU,Ryzen 7 5700X3d,390.93,3,2025-09-19,Credit Card,Delivered,2,1.7
+635,Celka Lilford,RAM,RTX 5060,580.95,5,2025-12-02,Cash,Shipped,1,3.9
+636,King Kellie,RAM,750W Gold,635.53,3,2026-02-15,PayPal,Delivered,3,4.1
+637,Eduard Ambrois,GPU,750W Gold,381.25,4,2026-04-17,GCash,Cancelled,3,4.0
+638,Sibel Kells,CPU,16GB DDR4,334.5,2,2025-08-02,Cash,Shipped,3,3.6
+639,Denny Havers,RAM,B550 Motherboard,994.05,3,2025-05-23,PayPal,Cancelled,3,1.7
+640,Eleen enzley,Power Supply,Ryzen 7 5700X3d,342.5,2,2025-10-14,Credit Card,Cancelled,3,2.7
+641,Ailyn Ruberti,GPU,Ryzen 7 5700X3d,136.31,5,2025-12-14,PayPal,Shipped,2,4.9
+642,Karee Gooms,RAM,16GB DDR4,242.79,4,2025-07-17,Credit Card,Processing,3,3.0
+643,Ulrica Donaway,CPU,B550 Motherboard,284.85,5,2026-04-14,PayPal,Shipped,1,2.8
+644,Mattie Guiot,GPU,B550 Motherboard,384.65,5,2025-07-28,Credit Card,Cancelled,1,3.9
+645,Deidre Snarr,Motherboard,750W Gold,139.31,5,2026-03-03,PayPal,Shipped,2,2.8
+646,Betti Tidcombe,GPU,750W Gold,183.93,4,2025-12-22,Credit Card,Processing,3,2.5
+647,Izabel Delgardo,GPU,RTX 5060,567.08,5,2025-05-03,GCash,Cancelled,3,4.0
+648,Kurt Lowings,Power Supply,B550 Motherboard,212.45,4,2025-09-17,GCash,Processing,2,3.9
+649,Trefor Guilloton,RAM,16GB DDR4,267.74,1,2025-12-16,GCash,Shipped,3,2.3
+650,Ricki Arangy,CPU,16GB DDR4,899.7,3,2026-02-28,PayPal,Cancelled,3,2.3
+651,Ophelia Wardhough,Motherboard,Ryzen 7 5700X3d,74.1,5,2025-12-24,PayPal,Cancelled,1,4.5
+652,Ryun Tebbit,Motherboard,RTX 5060,131.13,2,2025-07-24,PayPal,Shipped,2,1.9
+653,Jana Donoghue,RAM,Ryzen 7 5700X3d,753.52,4,2025-11-02,Credit Card,Shipped,2,4.4
+654,Felecia Poli,RAM,RTX 5060,726.45,4,2026-01-12,Cash,Processing,1,3.8
+655,Aylmer Drewes,GPU,B550 Motherboard,959.37,1,2025-06-22,Credit Card,Processing,1,2.3
+656,Cherie Schneidau,CPU,B550 Motherboard,838.43,2,2025-10-04,GCash,Cancelled,2,3.0
+657,Marten Tofano,RAM,16GB DDR4,943.11,5,2025-07-11,GCash,Delivered,3,2.8
+658,Launce Balderstone,GPU,B550 Motherboard,92.76,5,2025-10-25,GCash,Processing,1,2.4
+659,Lexine Webland,Power Supply,Ryzen 7 5700X3d,217.17,2,2025-10-26,Cash,Processing,2,4.7
+660,Dyanna Bastow,RAM,RTX 5060,938.1,1,2025-08-28,Credit Card,Shipped,1,2.0
+661,Sarajane Barrim,RAM,RTX 5060,745.48,1,2025-08-08,Cash,Processing,2,1.6
+662,Magdalena Lisamore,Power Supply,Ryzen 7 5700X3d,548.01,1,2026-03-19,Cash,Processing,1,2.6
+663,Rosalia Garrity,RAM,Ryzen 7 5700X3d,788.85,2,2026-04-24,PayPal,Delivered,2,4.4
+664,Noble Rothwell,Motherboard,750W Gold,894.34,4,2025-12-23,GCash,Delivered,2,4.8
+665,Chanda Basil,RAM,Ryzen 7 5700X3d,284.51,1,2025-08-25,Cash,Shipped,1,2.9
+666,Miriam Skyme,CPU,16GB DDR4,800.27,1,2025-11-25,GCash,Cancelled,1,2.1
+667,Debbi Brookton,Motherboard,B550 Motherboard,443.52,4,2025-04-29,GCash,Delivered,3,1.1
+668,Alfi Nana,Power Supply,16GB DDR4,744.68,4,2025-06-16,PayPal,Shipped,3,4.0
+669,Marilyn Batters,Power Supply,RTX 5060,653.4,2,2025-07-29,Credit Card,Processing,2,4.1
+670,Katrinka Stillman,CPU,B550 Motherboard,631.03,1,2026-03-03,Credit Card,Cancelled,1,4.3
+671,Matthew Garfoot,Motherboard,RTX 5060,632.78,1,2025-08-26,Credit Card,Processing,1,1.6
+672,Arlyne Rowlstone,GPU,16GB DDR4,947.25,2,2026-02-12,Credit Card,Shipped,1,3.2
+673,Rhoda Persse,CPU,RTX 5060,757.73,2,2025-06-24,Credit Card,Cancelled,2,1.0
+674,Pierette Bygrave,Power Supply,16GB DDR4,443.46,3,2026-03-16,GCash,Shipped,2,3.9
+675,Bathsheba Dicey,GPU,750W Gold,709.42,4,2026-04-25,Credit Card,Delivered,2,3.6
+676,Jacob Meak,Motherboard,16GB DDR4,899.01,5,2026-04-20,GCash,Shipped,2,3.8
+677,Stuart Manns,GPU,RTX 5060,81.22,5,2025-07-20,Cash,Delivered,1,2.0
+678,Lexie Greenhalf,Motherboard,16GB DDR4,494.34,3,2025-07-14,PayPal,Delivered,2,4.8
+679,Benedicta Whitchurch,RAM,Ryzen 7 5700X3d,541.04,3,2025-07-25,Credit Card,Cancelled,3,1.8
+680,Danica Wibrew,RAM,Ryzen 7 5700X3d,727.89,2,2025-08-06,Credit Card,Shipped,3,3.0
+681,Louella Wray,RAM,Ryzen 7 5700X3d,701.2,1,2025-07-03,Credit Card,Delivered,3,3.1
+682,Glynnis McKevitt,CPU,B550 Motherboard,925.63,4,2025-06-08,GCash,Cancelled,1,4.9
+683,Gipsy Simmance,Motherboard,B550 Motherboard,241.75,5,2026-01-26,GCash,Shipped,1,2.5
+684,Charmine Skurray,GPU,750W Gold,184.84,2,2025-07-27,Cash,Shipped,1,3.4
+685,Luise McKerrow,RAM,750W Gold,382.4,1,2025-05-06,Credit Card,Cancelled,1,3.6
+686,Lira Galiero,RAM,Ryzen 7 5700X3d,152.56,2,2026-02-01,GCash,Processing,2,1.5
+687,Zarah Lampl,CPU,Ryzen 7 5700X3d,313.51,5,2025-06-30,GCash,Delivered,3,2.1
+688,Powell Guilliatt,GPU,Ryzen 7 5700X3d,296.04,1,2026-04-23,Credit Card,Shipped,3,3.8
+689,Ximenez Taberer,Power Supply,RTX 5060,667.11,3,2025-10-25,Cash,Cancelled,1,1.3
+690,Holden Drakard,Power Supply,Ryzen 7 5700X3d,724.65,1,2026-01-10,GCash,Shipped,3,1.3
+691,Nerita Darrel,Motherboard,16GB DDR4,674.12,4,2026-03-28,Credit Card,Delivered,3,4.8
+692,Jasmina Wilfling,Motherboard,Ryzen 7 5700X3d,801.31,2,2025-08-04,PayPal,Processing,3,2.3
+693,Hyacintha Rayburn,CPU,16GB DDR4,292.55,3,2025-08-01,Cash,Processing,1,4.7
+694,Melony Linstead,GPU,Ryzen 7 5700X3d,102.98,5,2026-01-12,PayPal,Delivered,2,1.7
+695,Welby Wilmut,RAM,16GB DDR4,528.12,3,2025-09-15,Credit Card,Cancelled,2,1.5
+696,Janenna Colledge,Motherboard,B550 Motherboard,726.77,2,2025-10-01,PayPal,Shipped,1,2.9
+697,Nedda Kornalik,RAM,RTX 5060,917.39,2,2025-07-10,PayPal,Cancelled,3,2.4
+698,Tanhya Shitliff,Power Supply,RTX 5060,344.98,5,2026-03-24,Credit Card,Processing,2,1.1
+699,Sarge Dreakin,CPU,RTX 5060,809.53,2,2026-03-12,Credit Card,Cancelled,2,4.8
+700,Keir Eddoes,RAM,B550 Motherboard,804.91,4,2025-07-04,PayPal,Shipped,2,4.1
+701,Hortense Sargint,GPU,RTX 5060,838.76,2,2025-05-31,Credit Card,Shipped,3,3.9
+702,Ania MacDermot,GPU,Ryzen 7 5700X3d,125.44,1,2025-05-23,Credit Card,Delivered,2,4.3
+703,Titus Bernardot,GPU,RTX 5060,519.21,2,2026-03-11,Cash,Cancelled,2,3.2
+704,Joe Hamel,GPU,RTX 5060,302.76,3,2025-11-28,GCash,Delivered,2,2.9
+705,Peyton Foreman,RAM,Ryzen 7 5700X3d,138.36,2,2025-09-02,Cash,Delivered,3,2.3
+706,Shaylah Belward,GPU,RTX 5060,98.95,2,2025-06-04,Cash,Processing,2,4.6
+707,Clark Cooch,RAM,B550 Motherboard,417.84,1,2025-07-09,PayPal,Shipped,3,3.6
+708,Eugenius Hiers,Motherboard,Ryzen 7 5700X3d,400.43,1,2025-05-14,Cash,Processing,1,3.7
+709,Audre Ronchetti,Motherboard,16GB DDR4,683.82,4,2025-12-13,Cash,Shipped,3,3.3
+710,Gerhardt Vail,GPU,750W Gold,407.63,5,2025-11-11,PayPal,Delivered,1,4.0
+711,Jon Aldis,Motherboard,750W Gold,847.52,3,2026-04-19,PayPal,Delivered,2,1.1
+712,Timmie Olive,Power Supply,750W Gold,614.57,4,2025-09-03,GCash,Processing,1,3.2
+713,Annecorinne Mathieu,Power Supply,750W Gold,829.92,3,2026-01-14,Credit Card,Cancelled,2,1.5
+714,Katrine Korting,RAM,B550 Motherboard,889.31,4,2025-06-16,Credit Card,Delivered,2,4.5
+715,Jessie Mantram,Power Supply,750W Gold,91.76,1,2025-11-04,Cash,Cancelled,3,3.6
+716,Alejoa Labeuil,GPU,16GB DDR4,383.99,4,2026-01-07,PayPal,Cancelled,1,1.8
+717,Marijo Jammes,CPU,B550 Motherboard,662.94,5,2025-08-15,GCash,Shipped,1,3.0
+718,Alana Batisse,Motherboard,16GB DDR4,848.62,5,2025-10-15,PayPal,Shipped,3,2.8
+719,Ninon Snellman,Power Supply,RTX 5060,689.24,5,2025-05-08,PayPal,Cancelled,2,2.7
+720,Marita Rickson,Motherboard,RTX 5060,264.55,4,2025-07-19,Credit Card,Cancelled,1,2.3
+721,Neel Moberley,RAM,B550 Motherboard,709.65,2,2025-08-22,PayPal,Cancelled,3,3.3
+722,Priscella Ritchard,Power Supply,16GB DDR4,812.12,5,2026-01-05,GCash,Shipped,1,2.8
+723,Reinhold Schoenleiter,CPU,Ryzen 7 5700X3d,306.24,2,2025-11-05,Cash,Cancelled,3,2.6
+724,Penrod Collip,Motherboard,Ryzen 7 5700X3d,442.12,5,2025-09-24,Cash,Processing,3,3.0
+725,Kasper Guillet,Power Supply,B550 Motherboard,472.82,2,2025-06-15,Cash,Processing,3,1.4
+726,Garold Galia,GPU,RTX 5060,545.03,2,2026-03-02,Cash,Shipped,2,4.7
+727,Giovanni Risom,RAM,Ryzen 7 5700X3d,485.27,1,2025-07-09,PayPal,Processing,1,3.3
+728,Jarred Christofle,Motherboard,B550 Motherboard,735.34,5,2025-06-24,Credit Card,Cancelled,3,1.8
+729,Freda Kopisch,RAM,Ryzen 7 5700X3d,932.23,1,2026-01-23,Credit Card,Cancelled,1,1.3
+730,Sven Bilton,RAM,16GB DDR4,881.6,1,2025-11-21,GCash,Delivered,3,3.4
+731,Avrit Karpenya,Power Supply,RTX 5060,352.61,5,2025-08-03,Cash,Cancelled,3,2.2
+732,Weston Cunde,GPU,RTX 5060,454.23,5,2026-04-14,PayPal,Processing,3,3.1
+733,Cate Beach,GPU,RTX 5060,911.42,1,2025-08-15,GCash,Delivered,1,2.1
+734,Shea Wimpeney,GPU,B550 Motherboard,698.1,2,2025-11-13,PayPal,Processing,2,4.9
+735,Raina Maass,Power Supply,Ryzen 7 5700X3d,827.87,2,2026-01-27,Cash,Delivered,1,4.9
+736,Kaila Bolding,RAM,750W Gold,744.97,4,2025-04-28,Cash,Delivered,3,3.0
+737,Pammie Reinbech,GPU,750W Gold,463.11,3,2025-05-22,GCash,Delivered,2,1.7
+738,Carol-jean Saiger,Power Supply,750W Gold,574.03,2,2026-02-02,PayPal,Delivered,2,1.5
+739,Burt Spargo,GPU,B550 Motherboard,77.91,2,2025-09-30,GCash,Delivered,2,1.2
+740,Crichton Symes,Motherboard,16GB DDR4,369.19,4,2025-07-25,GCash,Cancelled,1,1.7
+741,Alvy Milleton,CPU,Ryzen 7 5700X3d,827.72,2,2025-10-31,GCash,Shipped,2,2.1
+742,Dori Yerborn,CPU,750W Gold,130.91,2,2025-07-02,Cash,Shipped,1,1.8
+743,Hyatt Mulqueeny,Power Supply,16GB DDR4,291.8,1,2025-10-17,PayPal,Processing,2,2.1
+744,Lexine Raspin,RAM,RTX 5060,540.96,4,2025-12-19,GCash,Cancelled,3,1.3
+745,Rhianna Joul,RAM,16GB DDR4,636.63,3,2025-09-10,Cash,Shipped,1,2.0
+746,Wiatt Piscot,RAM,750W Gold,245.95,4,2026-02-23,Cash,Shipped,2,3.3
+747,Sheela McCutcheon,Motherboard,RTX 5060,234.02,5,2026-01-14,PayPal,Shipped,3,2.0
+748,Ailee Snuggs,Power Supply,Ryzen 7 5700X3d,72.71,1,2025-08-14,PayPal,Processing,2,4.1
+749,Hilde Radwell,GPU,Ryzen 7 5700X3d,393.98,3,2025-06-20,Credit Card,Delivered,1,2.0
+750,Arlena Cowherd,Motherboard,Ryzen 7 5700X3d,100.39,1,2025-08-26,GCash,Shipped,1,4.5
+751,Grier Issitt,RAM,16GB DDR4,243.83,5,2025-06-30,GCash,Cancelled,3,4.7
+752,Scottie Crickett,CPU,750W Gold,643.04,5,2025-05-30,Cash,Cancelled,1,2.0
+753,Lorraine Murphey,Power Supply,RTX 5060,280.25,4,2026-01-09,GCash,Delivered,3,3.5
+754,Garrek Hellin,CPU,RTX 5060,135.45,1,2025-06-04,Credit Card,Cancelled,3,2.9
+755,Sarina Pattisson,GPU,Ryzen 7 5700X3d,613.79,2,2025-06-28,GCash,Shipped,3,4.6
+756,Cynde Glasspool,Motherboard,16GB DDR4,796.06,1,2025-10-30,PayPal,Delivered,1,1.7
+757,Christoffer Shere,Power Supply,750W Gold,733.6,2,2025-06-11,PayPal,Processing,2,3.6
+758,Pascal Burgott,CPU,16GB DDR4,233.46,2,2025-09-09,Cash,Delivered,1,3.5
+759,Nina Barriball,RAM,RTX 5060,848.15,3,2026-04-01,GCash,Delivered,2,4.5
+760,Beilul Demaid,RAM,16GB DDR4,544.04,4,2025-09-27,GCash,Cancelled,3,4.4
+761,Gaylor Grimoldby,Power Supply,RTX 5060,467.78,4,2025-05-21,Cash,Cancelled,1,3.0
+762,Laetitia Wildman,CPU,16GB DDR4,77.28,4,2025-08-13,Credit Card,Delivered,1,3.5
+763,Carissa Lyste,RAM,750W Gold,247.66,1,2025-05-16,GCash,Shipped,3,3.7
+764,Nikolaos Van Hesteren,RAM,16GB DDR4,105.69,1,2025-07-08,GCash,Processing,2,2.6
+765,Lilllie Thewys,CPU,750W Gold,626.81,5,2025-12-02,Cash,Processing,1,4.2
+766,Britt Ludwell,Power Supply,750W Gold,75.61,4,2025-11-10,Cash,Processing,2,1.8
+767,Eugene Beddis,RAM,Ryzen 7 5700X3d,201.76,3,2025-12-12,Cash,Shipped,2,4.5
+768,Herrick Gelderd,CPU,750W Gold,277.23,3,2025-10-31,Cash,Shipped,1,2.6
+769,Allegra Bugge,Motherboard,Ryzen 7 5700X3d,208.32,5,2025-06-17,Credit Card,Processing,1,3.8
+770,Becki Dudeney,Motherboard,B550 Motherboard,726.44,5,2026-03-04,GCash,Delivered,2,2.9
+771,Ardenia Daykin,Power Supply,RTX 5060,576.32,1,2025-12-04,PayPal,Cancelled,2,3.0
+772,Viviene Shaylor,Motherboard,16GB DDR4,149.91,2,2025-10-10,Credit Card,Cancelled,2,2.9
+773,Keelby Tumbridge,GPU,16GB DDR4,892.23,2,2025-11-13,GCash,Cancelled,1,4.5
+774,Pippy Wilkenson,CPU,16GB DDR4,380.45,5,2025-11-01,PayPal,Cancelled,3,2.3
+775,Jule Storrie,RAM,B550 Motherboard,605.6,2,2026-01-23,GCash,Delivered,2,4.9
+776,Harlie Brounfield,GPU,750W Gold,427.35,4,2025-12-22,GCash,Cancelled,1,4.8
+777,Hatty Goundry,CPU,RTX 5060,863.74,1,2025-10-03,Cash,Delivered,3,4.0
+778,Brander Sedge,Motherboard,RTX 5060,997.73,2,2025-09-20,GCash,Cancelled,1,3.7
+779,Noby Thominga,RAM,750W Gold,956.65,3,2025-09-27,Cash,Cancelled,1,3.6
+780,Grove Bollam,GPU,Ryzen 7 5700X3d,816.71,2,2025-10-21,GCash,Delivered,2,4.1
+781,Eldridge Grinham,Motherboard,Ryzen 7 5700X3d,56.54,5,2026-01-29,GCash,Cancelled,1,2.1
+782,Bealle Dent,GPU,Ryzen 7 5700X3d,492.57,2,2025-07-24,PayPal,Cancelled,2,4.3
+783,Hasty Beckey,GPU,750W Gold,899.05,2,2025-10-17,Cash,Processing,2,2.8
+784,Solomon Dixcey,Motherboard,Ryzen 7 5700X3d,330.7,5,2025-05-23,PayPal,Shipped,1,3.1
+785,Lucienne Tesh,Power Supply,Ryzen 7 5700X3d,380.47,3,2025-09-27,GCash,Cancelled,3,3.2
+786,Vallie Waber,GPU,B550 Motherboard,369.64,2,2025-08-04,PayPal,Delivered,2,2.8
+787,Justin Lafranconi,Power Supply,750W Gold,240.99,4,2025-09-29,Cash,Processing,3,3.6
+788,Modestia Castagnier,RAM,750W Gold,188.23,5,2026-03-26,Credit Card,Cancelled,3,1.8
+789,Randolph Dignall,GPU,16GB DDR4,942.39,1,2025-12-16,Credit Card,Cancelled,2,2.4
+790,Sara-ann Bastock,Power Supply,750W Gold,493.95,1,2025-12-07,Credit Card,Processing,3,3.0
+791,Lillian Ochterlony,Power Supply,Ryzen 7 5700X3d,755.35,3,2025-09-15,GCash,Processing,1,3.7
+792,Sella O' Liddy,CPU,B550 Motherboard,338.58,2,2025-10-23,Cash,Shipped,2,3.3
+793,Etty Kalker,Motherboard,Ryzen 7 5700X3d,202.69,5,2025-06-04,Cash,Cancelled,2,4.6
+794,Pall Klus,GPU,Ryzen 7 5700X3d,860.62,2,2026-03-14,Cash,Delivered,2,3.4
+795,Rory Kellick,CPU,Ryzen 7 5700X3d,704.61,1,2025-05-12,PayPal,Processing,3,4.5
+796,Cyb Tommis,Power Supply,RTX 5060,258.74,4,2025-08-05,Cash,Cancelled,3,2.9
+797,Ignacius Brett,CPU,16GB DDR4,732.7,5,2025-12-02,Cash,Cancelled,1,2.2
+798,Editha Tethacot,Power Supply,B550 Motherboard,526.09,3,2026-03-01,Cash,Shipped,2,3.6
+799,May Roels,GPU,16GB DDR4,547.19,3,2026-01-24,GCash,Cancelled,3,5.0
+800,Demetri Manifould,Motherboard,B550 Motherboard,545.14,2,2025-09-18,Credit Card,Processing,2,4.2
+801,Phillipe Battey,Power Supply,Ryzen 7 5700X3d,161.24,5,2025-11-29,PayPal,Delivered,1,2.3
+802,Elle Whitsey,CPU,Ryzen 7 5700X3d,859.35,3,2025-07-05,Credit Card,Cancelled,3,3.7
+803,Lulu Flewitt,GPU,Ryzen 7 5700X3d,974.6,2,2025-06-22,Credit Card,Delivered,2,4.4
+804,Pietrek Entissle,CPU,B550 Motherboard,614.52,1,2026-01-02,Credit Card,Cancelled,3,2.0
+805,Daloris Wims,GPU,RTX 5060,986.48,3,2025-10-08,Cash,Shipped,1,2.8
+806,Collete Howcroft,Power Supply,16GB DDR4,217.77,5,2025-12-24,PayPal,Delivered,3,1.1
+807,Aviva Race,GPU,B550 Motherboard,270.94,5,2025-05-25,Cash,Processing,2,3.4
+808,Brander Garnall,RAM,B550 Motherboard,966.32,5,2026-04-17,GCash,Shipped,2,2.3
+809,Sawyere Keward,RAM,16GB DDR4,362.52,2,2025-06-10,Credit Card,Shipped,1,4.0
+810,Rowena Walwood,Power Supply,16GB DDR4,166.8,5,2026-03-26,GCash,Processing,3,1.2
+811,Mellisa Hargrave,Motherboard,B550 Motherboard,405.57,5,2025-06-02,Cash,Delivered,3,2.8
+812,Winne Spaduzza,Motherboard,750W Gold,587.24,2,2025-05-25,Credit Card,Shipped,3,3.6
+813,Wyatan Grastye,RAM,750W Gold,419.23,2,2025-05-26,GCash,Delivered,1,4.4
+814,Mommy Ambrose,CPU,Ryzen 7 5700X3d,422.44,1,2026-01-29,GCash,Shipped,3,4.0
+815,Ryun Braga,CPU,B550 Motherboard,913.57,3,2025-11-16,GCash,Shipped,3,1.8
+816,Stephenie Curwen,GPU,B550 Motherboard,265.17,5,2025-11-14,PayPal,Shipped,3,2.5
+817,Clement Smitherman,GPU,16GB DDR4,216.65,2,2025-09-16,Cash,Cancelled,3,1.7
+818,Nicole Tenman,Motherboard,RTX 5060,692.71,3,2026-03-10,PayPal,Processing,3,1.1
+819,Brittni Clunie,Motherboard,Ryzen 7 5700X3d,841.88,1,2025-11-29,Cash,Processing,3,1.0
+820,Raleigh Beaver,GPU,Ryzen 7 5700X3d,145.56,2,2026-03-14,GCash,Cancelled,3,3.3
+821,Royal Chislett,CPU,RTX 5060,476.99,2,2025-08-29,GCash,Shipped,3,2.8
+822,Jimmy Pancoast,Power Supply,B550 Motherboard,133.77,2,2025-10-11,Cash,Delivered,1,1.5
+823,Emelina Wait,CPU,16GB DDR4,271.54,1,2025-10-23,Cash,Shipped,3,5.0
+824,Tersina Montague,CPU,16GB DDR4,892.54,1,2026-04-01,PayPal,Cancelled,1,4.0
+825,Bobbie Broom,GPU,Ryzen 7 5700X3d,98.66,5,2026-01-09,PayPal,Processing,1,1.7
+826,Chilton Lukash,CPU,RTX 5060,125.22,5,2025-05-23,PayPal,Delivered,1,1.0
+827,Merci Karby,GPU,16GB DDR4,766.81,2,2026-04-09,PayPal,Processing,3,2.3
+828,Humbert Wakelin,RAM,Ryzen 7 5700X3d,617.44,4,2025-12-28,Cash,Processing,1,2.1
+829,Iolande Godfroy,Power Supply,B550 Motherboard,591.67,1,2025-12-16,PayPal,Cancelled,2,3.8
+830,Ulla Bollon,CPU,750W Gold,772.43,3,2025-05-19,PayPal,Delivered,3,2.9
+831,Kirsti Tripett,Motherboard,RTX 5060,975.21,1,2025-11-15,Cash,Processing,1,3.1
+832,Thacher Boothby,CPU,750W Gold,736.28,3,2025-06-05,GCash,Processing,2,1.0
+833,Dick Lydon,Motherboard,Ryzen 7 5700X3d,246.12,1,2025-12-04,PayPal,Cancelled,2,2.7
+834,Birch Wombwell,CPU,RTX 5060,113.35,3,2025-08-31,Credit Card,Delivered,3,1.6
+835,Walker Colvie,Power Supply,750W Gold,842.7,2,2025-11-18,Cash,Processing,2,1.2
+836,Merline Kimberley,Power Supply,Ryzen 7 5700X3d,587.54,3,2026-04-14,GCash,Shipped,3,4.5
+837,Corena Upton,CPU,RTX 5060,777.6,3,2025-11-02,GCash,Cancelled,3,1.3
+838,Lanni Barber,CPU,B550 Motherboard,803.34,2,2026-04-23,GCash,Delivered,3,4.3
+839,Kacey Dubery,CPU,B550 Motherboard,650.86,2,2025-08-31,PayPal,Cancelled,3,1.3
+840,Gunar Leads,Power Supply,16GB DDR4,238.71,1,2025-12-10,Cash,Processing,2,4.3
+841,Byrle Goldring,Motherboard,B550 Motherboard,765.93,2,2025-04-30,Credit Card,Delivered,3,4.4
+842,Wilona MacSween,CPU,Ryzen 7 5700X3d,694.54,3,2026-03-21,GCash,Processing,2,2.3
+843,Fania Emes,RAM,RTX 5060,52.2,3,2025-07-01,PayPal,Shipped,1,2.4
+844,Webster Sadlier,Power Supply,16GB DDR4,336.13,4,2025-08-19,Credit Card,Shipped,1,4.8
+845,Lucine Fliege,Power Supply,RTX 5060,417.74,3,2026-03-10,Credit Card,Delivered,1,1.1
+846,Rinaldo Laise,Motherboard,16GB DDR4,100.32,2,2025-06-09,GCash,Cancelled,3,2.8
+847,Dawn Bellerby,RAM,B550 Motherboard,471.83,1,2025-05-09,Cash,Processing,1,2.7
+848,Hubie Pittam,Power Supply,RTX 5060,428.18,5,2026-03-02,GCash,Processing,1,3.8
+849,Roman Grigorushkin,CPU,Ryzen 7 5700X3d,416.38,2,2025-05-26,GCash,Cancelled,1,1.2
+850,Adolphus Minister,RAM,750W Gold,530.99,3,2025-10-04,Cash,Delivered,2,3.6
+851,Cristian Slogrove,CPU,750W Gold,704.7,1,2025-06-01,PayPal,Delivered,1,1.0
+852,Roseline Heaney`,Motherboard,750W Gold,588.37,1,2026-02-13,GCash,Shipped,3,4.8
+853,Evelyn Beauvais,RAM,RTX 5060,496.64,2,2026-02-19,PayPal,Cancelled,2,1.6
+854,Brunhilda Bockings,Motherboard,Ryzen 7 5700X3d,663.78,1,2025-08-01,Credit Card,Cancelled,2,4.1
+855,Kora Abrahamson,GPU,16GB DDR4,709.16,2,2025-05-31,Credit Card,Processing,1,3.7
+856,Benita Arkil,Power Supply,750W Gold,399.85,1,2025-08-27,Credit Card,Processing,2,2.9
+857,Mickey MacCahee,Motherboard,B550 Motherboard,332.79,1,2025-07-13,GCash,Delivered,3,4.1
+858,Mickie Bulloch,CPU,750W Gold,699.02,2,2025-05-05,Cash,Cancelled,2,4.8
+859,Edyth Di Biagi,Power Supply,Ryzen 7 5700X3d,789.91,1,2025-08-01,PayPal,Delivered,1,3.0
+860,Nani Ormrod,GPU,750W Gold,453.72,3,2026-02-28,PayPal,Cancelled,2,4.0
+861,Arnoldo Bowe,Motherboard,16GB DDR4,230.62,5,2025-05-26,Cash,Cancelled,3,4.3
+862,De witt Heinke,Power Supply,B550 Motherboard,147.79,4,2025-11-19,GCash,Processing,2,2.8
+863,Evelin Warrier,RAM,B550 Motherboard,332.13,2,2026-01-13,Credit Card,Processing,1,2.5
+864,Emlynn Kirsopp,Motherboard,16GB DDR4,980.36,5,2025-12-28,Cash,Delivered,3,2.8
+865,Kaylyn Cogzell,Power Supply,Ryzen 7 5700X3d,102.73,4,2026-01-21,PayPal,Delivered,2,1.1
+866,Kellen Iredell,CPU,B550 Motherboard,206.39,1,2025-08-17,GCash,Processing,1,4.3
+867,Millard Clampe,RAM,B550 Motherboard,683.77,2,2026-03-14,GCash,Cancelled,2,3.6
+868,Wakefield Oaks,Power Supply,16GB DDR4,204.4,4,2025-08-27,GCash,Shipped,1,3.6
+869,Denis Markey,CPU,750W Gold,594.91,3,2025-07-04,GCash,Cancelled,3,2.6
+870,Kristy Kingsland,GPU,Ryzen 7 5700X3d,578.81,1,2025-11-27,PayPal,Processing,2,2.6
+871,Mack Scipsey,RAM,B550 Motherboard,768.66,5,2025-05-20,PayPal,Processing,2,4.3
+872,Morry Rodell,CPU,16GB DDR4,938.26,5,2025-08-24,PayPal,Cancelled,1,2.5
+873,Kariotta Corns,GPU,16GB DDR4,128.08,2,2025-12-15,Credit Card,Processing,1,2.7
+874,Edin Brokenshaw,GPU,Ryzen 7 5700X3d,399.96,1,2025-07-13,Cash,Processing,1,3.6
+875,Marven Denk,GPU,Ryzen 7 5700X3d,931.41,3,2025-12-07,PayPal,Shipped,1,4.7
+876,Darby Kegg,GPU,16GB DDR4,753.15,5,2025-08-09,Cash,Delivered,1,3.5
+877,Cathyleen Boulden,Motherboard,750W Gold,689.77,4,2025-11-30,PayPal,Delivered,3,4.4
+878,Frayda Do Rosario,GPU,750W Gold,411.38,1,2025-05-19,GCash,Cancelled,3,3.2
+879,Marv Yegorovnin,CPU,B550 Motherboard,857.89,2,2025-07-25,PayPal,Processing,3,4.3
+880,Gwendolyn Barstow,Power Supply,Ryzen 7 5700X3d,172.97,1,2025-09-13,GCash,Shipped,3,4.3
+881,Barn MacGaughey,Power Supply,RTX 5060,806.58,4,2026-01-08,GCash,Shipped,1,1.9
+882,Shannan Burhouse,RAM,RTX 5060,477.95,1,2025-12-28,GCash,Cancelled,2,3.8
+883,Haleigh Keuntje,GPU,16GB DDR4,711.69,2,2025-12-26,PayPal,Processing,2,2.9
+884,Paula Shackell,RAM,B550 Motherboard,604.84,4,2026-01-30,PayPal,Cancelled,1,4.4
+885,Scotty Stirton,Motherboard,Ryzen 7 5700X3d,545.91,4,2025-11-02,Cash,Shipped,1,2.7
+886,Kelbee Bonney,CPU,RTX 5060,134.81,2,2025-08-06,PayPal,Delivered,2,4.4
+887,Irwin McConaghy,Power Supply,Ryzen 7 5700X3d,305.73,2,2025-08-17,PayPal,Cancelled,2,4.5
+888,Valry Ridgway,Motherboard,B550 Motherboard,504.25,4,2025-11-27,Credit Card,Processing,3,2.8
+889,Siusan Roach,Motherboard,Ryzen 7 5700X3d,680.2,5,2025-11-23,PayPal,Delivered,2,5.0
+890,Shelba Benbrick,Motherboard,Ryzen 7 5700X3d,650.32,4,2025-05-20,PayPal,Delivered,1,2.5
+891,Salomon Tredget,Power Supply,16GB DDR4,901.69,5,2025-12-30,PayPal,Shipped,2,5.0
+892,Anna-maria Fearenside,RAM,RTX 5060,959.25,4,2025-11-16,Cash,Processing,2,3.7
+893,Tate Lehrmann,GPU,16GB DDR4,275.24,1,2025-09-29,GCash,Delivered,1,2.6
+894,Hakim Mandel,CPU,16GB DDR4,113.72,5,2026-01-08,Cash,Processing,1,3.9
+895,Dwain Glauber,RAM,750W Gold,757.64,4,2025-12-26,PayPal,Shipped,3,3.0
+896,Aimil Spinozzi,Power Supply,16GB DDR4,978.59,2,2025-07-01,Credit Card,Cancelled,2,4.8
+897,Branden Goosey,GPU,Ryzen 7 5700X3d,904.72,5,2025-08-13,PayPal,Processing,1,1.2
+898,Nikki Slavin,RAM,B550 Motherboard,71.96,1,2025-10-17,GCash,Processing,2,1.4
+899,Maurits Gostyke,RAM,Ryzen 7 5700X3d,931.39,1,2025-05-01,Cash,Delivered,3,3.2
+900,Caryl Brasier,GPU,RTX 5060,152.06,1,2025-05-16,PayPal,Processing,2,2.1
+901,Miner Warbys,RAM,16GB DDR4,845.04,2,2025-08-27,Cash,Cancelled,1,2.6
+902,Sianna Aarons,Motherboard,16GB DDR4,777.37,1,2026-01-29,GCash,Shipped,2,3.9
+903,Raymund Brushneen,RAM,16GB DDR4,106.76,1,2025-10-19,PayPal,Cancelled,1,3.0
+904,Bert McLachlan,RAM,B550 Motherboard,131.88,3,2025-08-21,GCash,Cancelled,2,2.0
+905,Ethyl Di Giacomo,GPU,RTX 5060,820.64,2,2025-11-30,Cash,Cancelled,3,2.5
+906,Leon Wordington,GPU,750W Gold,547.48,4,2025-10-09,GCash,Shipped,1,4.5
+907,Desmond Banstead,GPU,B550 Motherboard,737.88,4,2026-02-28,GCash,Shipped,3,3.4
+908,Baryram Joska,Power Supply,16GB DDR4,966.43,4,2026-04-12,Cash,Processing,1,4.3
+909,Jocelin Ruberti,CPU,Ryzen 7 5700X3d,545.41,1,2026-04-22,Credit Card,Delivered,2,1.3
+910,Georges Garrat,RAM,RTX 5060,254.58,2,2025-11-05,PayPal,Processing,3,1.1
+911,Dewey Morl,Motherboard,B550 Motherboard,904.62,4,2025-11-29,GCash,Cancelled,2,3.8
+912,Kelsey Beldon,RAM,B550 Motherboard,723.73,4,2025-06-08,PayPal,Delivered,1,1.2
+913,Jehu Eliot,Motherboard,B550 Motherboard,415.4,2,2025-06-12,Credit Card,Delivered,3,1.8
+914,Stanley Vittore,GPU,RTX 5060,117.18,5,2026-04-01,PayPal,Cancelled,2,4.6
+915,Aguistin Serris,GPU,RTX 5060,682.93,4,2025-10-12,GCash,Cancelled,3,4.7
+916,Townie Janiszewski,CPU,16GB DDR4,472.09,5,2025-10-22,GCash,Shipped,2,1.3
+917,Aime Benninger,CPU,Ryzen 7 5700X3d,206.55,2,2026-02-02,Cash,Cancelled,2,3.3
+918,Chrysler Yeskin,GPU,Ryzen 7 5700X3d,146.77,1,2025-10-14,Credit Card,Shipped,1,2.4
+919,Vasily Lowre,RAM,16GB DDR4,874.09,1,2026-04-09,Cash,Processing,2,1.9
+920,Cletis Proffer,CPU,16GB DDR4,991.21,5,2025-11-04,Cash,Processing,2,2.4
+921,Werner Witherby,Power Supply,Ryzen 7 5700X3d,915.99,4,2025-05-23,Credit Card,Shipped,1,3.8
+922,Murray Sawl,RAM,Ryzen 7 5700X3d,488.44,4,2025-07-25,GCash,Processing,1,4.9
+923,Betteanne Averies,CPU,16GB DDR4,391.74,4,2026-03-28,PayPal,Processing,1,1.3
+924,Carita Batch,RAM,750W Gold,784.64,1,2025-04-26,PayPal,Cancelled,3,4.1
+925,Ferdinand Cansdill,Power Supply,RTX 5060,719.64,4,2025-08-22,Credit Card,Delivered,1,3.2
+926,Timotheus Pelz,Motherboard,16GB DDR4,808.03,2,2026-03-29,PayPal,Cancelled,1,4.6
+927,Auroora Bottle,GPU,16GB DDR4,934.66,4,2025-10-19,PayPal,Shipped,3,4.4
+928,Jelene Chatain,Motherboard,16GB DDR4,561.23,3,2025-06-10,PayPal,Delivered,2,2.6
+929,Tillie Groomebridge,RAM,B550 Motherboard,855.95,2,2025-08-26,PayPal,Shipped,1,3.8
+930,Reinhard Gearty,GPU,750W Gold,91.97,4,2026-02-03,PayPal,Processing,3,2.6
+931,Lavina Franchyonok,GPU,16GB DDR4,673.13,4,2025-08-22,Credit Card,Shipped,1,4.1
+932,Ingrim Griffe,CPU,Ryzen 7 5700X3d,145.38,1,2025-12-21,PayPal,Delivered,3,4.7
+933,Jilli Tellesson,Power Supply,750W Gold,103.66,5,2025-08-20,GCash,Shipped,2,3.4
+934,Matti Daughtery,Power Supply,16GB DDR4,242.01,3,2025-10-30,Cash,Shipped,1,4.6
+935,Joli Robak,Motherboard,750W Gold,251.49,2,2026-03-18,Cash,Delivered,1,1.7
+936,Jaquelin Bantock,GPU,16GB DDR4,847.6,2,2026-02-28,Credit Card,Processing,1,2.9
+937,Moise Hardan,RAM,Ryzen 7 5700X3d,914.89,2,2026-01-25,Credit Card,Delivered,1,1.4
+938,Deonne Menichi,GPU,750W Gold,111.47,3,2025-05-26,Credit Card,Processing,1,3.3
+939,Allen Farnorth,Power Supply,RTX 5060,706.84,1,2025-07-22,GCash,Cancelled,2,3.5
+940,Burton Godwyn,Power Supply,16GB DDR4,764.63,4,2026-03-28,GCash,Processing,1,4.9
+941,Westley Bristo,Motherboard,16GB DDR4,669.96,5,2026-02-19,GCash,Cancelled,1,1.2
+942,Genna Blabie,Motherboard,Ryzen 7 5700X3d,73.94,2,2025-08-09,PayPal,Delivered,1,4.4
+943,Aguistin Ferran,GPU,750W Gold,790.7,4,2026-03-19,Credit Card,Cancelled,2,3.2
+944,Maurie Bencher,GPU,750W Gold,293.88,4,2025-05-26,Cash,Delivered,3,3.4
+945,Darb MacNess,Power Supply,RTX 5060,522.21,4,2025-06-01,Credit Card,Shipped,3,4.9
+946,Devina Dowson,Power Supply,B550 Motherboard,556.11,1,2026-04-10,GCash,Processing,3,4.6
+947,Rance Wimmer,RAM,750W Gold,868.99,3,2025-10-09,Cash,Delivered,3,2.3
+948,Rozella Kearney,GPU,16GB DDR4,623.38,1,2025-12-28,Credit Card,Shipped,1,3.1
+949,Rogerio Patriche,CPU,B550 Motherboard,523.9,2,2026-03-30,PayPal,Processing,2,3.4
+950,Valentin Martello,Power Supply,RTX 5060,67.53,3,2026-04-12,PayPal,Delivered,3,2.7
+951,Friedrick Lissandrini,CPU,750W Gold,198.3,4,2025-09-18,PayPal,Processing,2,4.5
+952,Luce Scorton,Motherboard,B550 Motherboard,128.55,4,2025-08-31,GCash,Delivered,3,3.9
+953,Hadlee Crothers,RAM,B550 Motherboard,403.53,2,2026-04-03,GCash,Shipped,3,4.8
+954,Carolynn Bollam,CPU,750W Gold,904.6,5,2025-12-26,PayPal,Delivered,3,1.2
+955,Grantham Learned,CPU,750W Gold,398.57,4,2025-12-17,PayPal,Delivered,2,4.1
+956,Vince Rowbury,Motherboard,16GB DDR4,67.92,3,2025-08-06,PayPal,Processing,2,4.4
+957,Tiler Marle,Motherboard,750W Gold,992.35,1,2025-10-02,Cash,Cancelled,1,3.4
+958,Xena Miettinen,GPU,B550 Motherboard,750.09,3,2026-04-05,Credit Card,Processing,3,1.8
+959,Clayborn Vasnetsov,Motherboard,750W Gold,121.69,3,2026-02-26,PayPal,Processing,2,2.2
+960,Gussy Sleightholme,Power Supply,Ryzen 7 5700X3d,80.65,4,2026-02-10,Credit Card,Processing,1,1.9
+961,Cherilyn Abrahamoff,Motherboard,16GB DDR4,296.18,4,2026-01-02,Credit Card,Delivered,2,4.5
+962,Eirena Luck,Power Supply,16GB DDR4,123.2,3,2025-07-31,Credit Card,Shipped,3,4.6
+963,Paolina Beadel,GPU,Ryzen 7 5700X3d,182.13,5,2026-02-12,PayPal,Cancelled,2,1.1
+964,Philippa Carah,CPU,RTX 5060,251.63,1,2026-04-09,Credit Card,Delivered,2,3.3
+965,Claude Scrimshire,Motherboard,RTX 5060,817.94,1,2026-03-26,PayPal,Cancelled,2,3.8
+966,Audi Cocksedge,GPU,RTX 5060,504.78,4,2025-11-15,Cash,Processing,1,1.1
+967,Hobie Mandrake,Power Supply,B550 Motherboard,180.38,5,2026-01-24,GCash,Cancelled,1,2.2
+968,Beret Schusterl,GPU,16GB DDR4,783.37,1,2025-09-15,Credit Card,Cancelled,2,3.1
+969,Milena Haggerwood,CPU,RTX 5060,856.97,5,2025-08-12,Cash,Cancelled,2,2.5
+970,Cyril Wooff,GPU,16GB DDR4,354.37,2,2026-01-25,Credit Card,Processing,3,3.7
+971,Elbertina Teall,GPU,750W Gold,431.85,4,2025-05-03,GCash,Cancelled,3,3.4
+972,Lari Sowley,GPU,Ryzen 7 5700X3d,320.14,2,2025-08-15,Credit Card,Delivered,3,3.3
+973,Ferdy Bulluck,Power Supply,RTX 5060,245.39,1,2025-09-30,Credit Card,Delivered,2,1.3
+974,Lauritz Bather,GPU,B550 Motherboard,544.68,3,2026-02-23,Cash,Delivered,2,4.8
+975,Carver Giberd,Motherboard,B550 Motherboard,256.67,4,2025-10-26,GCash,Cancelled,3,1.1
+976,Germayne Grigorushkin,Power Supply,B550 Motherboard,304.8,2,2025-12-29,PayPal,Processing,3,2.8
+977,Byrle Storr,Motherboard,16GB DDR4,969.88,2,2025-08-08,PayPal,Cancelled,3,1.8
+978,Dav Tranmer,GPU,Ryzen 7 5700X3d,880.62,3,2026-01-07,Credit Card,Delivered,3,2.9
+979,Willetta Derby,GPU,RTX 5060,96.13,2,2025-10-24,GCash,Processing,1,1.9
+980,Sibyl Ingall,Power Supply,750W Gold,596.39,3,2025-12-26,PayPal,Cancelled,2,4.3
+981,Gilberto Sedgemond,GPU,B550 Motherboard,724.6,2,2026-02-17,PayPal,Shipped,2,4.2
+982,Ramonda Shillitto,Motherboard,B550 Motherboard,798.85,5,2026-02-16,PayPal,Processing,2,2.4
+983,Sella Sebright,Motherboard,B550 Motherboard,613.67,4,2025-06-20,Cash,Processing,1,3.6
+984,Teador Dignon,GPU,16GB DDR4,898.02,3,2026-01-04,PayPal,Cancelled,3,3.4
+985,Nichole Moggle,Power Supply,RTX 5060,298.26,3,2025-10-08,GCash,Processing,3,3.2
+986,Roslyn Fishbourne,CPU,B550 Motherboard,271.21,5,2025-07-25,Cash,Cancelled,2,1.7
+987,Sharron Finley,GPU,B550 Motherboard,660.85,4,2026-01-15,Cash,Shipped,2,1.2
+988,Jorrie Rentelll,Motherboard,RTX 5060,803.57,5,2025-05-09,PayPal,Cancelled,1,3.6
+989,Ansel Balasini,Motherboard,16GB DDR4,758.64,2,2025-06-25,Credit Card,Delivered,3,4.7
+990,Rae Sinderland,Power Supply,Ryzen 7 5700X3d,339.63,2,2025-11-26,GCash,Shipped,2,2.8
+991,Ada Merrgen,Motherboard,16GB DDR4,928.46,5,2025-09-03,Cash,Processing,3,1.3
+992,Aldon Wisedale,RAM,RTX 5060,688.37,1,2025-07-31,PayPal,Processing,1,4.9
+993,Falkner Hayle,Power Supply,B550 Motherboard,713.93,4,2025-10-04,Cash,Shipped,2,1.0
+994,Malva Goolden,GPU,16GB DDR4,509.48,1,2025-08-05,GCash,Cancelled,1,2.2
+995,Winston Tatham,GPU,B550 Motherboard,263.04,4,2026-03-14,GCash,Cancelled,1,4.1
+996,Terra Silversmid,CPU,RTX 5060,889.28,4,2025-11-04,Credit Card,Delivered,3,4.8
+997,Janelle Volett,Motherboard,B550 Motherboard,738.42,4,2025-08-01,GCash,Cancelled,3,1.7
+998,Toma Furze,GPU,Ryzen 7 5700X3d,279.59,5,2025-04-29,Credit Card,Delivered,3,3.9
+999,Kristel Marrington,RAM,Ryzen 7 5700X3d,698.09,4,2025-11-07,PayPal,Processing,1,3.9
+1000,Adela Scott,Motherboard,750W Gold,237.86,4,2025-11-06,Credit Card,Cancelled,3,2.2
